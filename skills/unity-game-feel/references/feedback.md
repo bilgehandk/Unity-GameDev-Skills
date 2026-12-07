@@ -66,6 +66,7 @@ Cinemachine 3 uses the namespace `Unity.Cinemachine`.
 
 - Add settings for **Screen shake** (0–100%), **Flashes** (on/off) and **Vibration** (on/off). Route every effect through them.
 - Flashes: no more than 3 per second over 25% or more of the screen, and no flashing sequence longer than 5 s. Never call the game "epilepsy safe".
+- These three settings belong in the game's accessibility options: see `unity-game-accessibility` (`GameAccessibilityOptions.cs`) for the full set and how consumers subscribe.
 
 ## Sources
 
