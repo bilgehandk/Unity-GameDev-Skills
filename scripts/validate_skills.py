@@ -2,7 +2,7 @@
 """Validate every skills/<name>/SKILL.md against the Agent Skills spec and this repo's token budget.
 
 Checks: frontmatter parses; only spec keys; name matches folder and the spec's charset;
-description 1-1024 chars; body <= 500 lines and <= 8 KB; every relative markdown link resolves;
+description 1-450 chars (spec allows 1024; this repo keeps it shorter); body <= 500 lines and <= 8 KB; every relative markdown link resolves;
 reference files over 100 lines have a Contents section. Standard library only.
 
 Usage: python3 scripts/validate_skills.py [skills_dir]
@@ -16,6 +16,7 @@ NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 LINK_RE = re.compile(r"\]\(([^)#\s]+)(#[^)\s]*)?\)")
 MAX_BODY_LINES = 500
 MAX_BODY_BYTES = 8192
+MAX_DESC_CHARS = 450
 
 
 def parse_frontmatter(text):
@@ -76,8 +77,8 @@ def main():
         if name != skill_dir.name or not NAME_RE.match(name) or len(name) > 64:
             problems.append(f"{skill}: name {name!r} must match folder and [a-z0-9-], <= 64 chars")
         desc = fm.get("description", "")
-        if not isinstance(desc, str) or not 1 <= len(desc) <= 1024:
-            problems.append(f"{skill}: description must be 1-1024 chars (is {len(desc)})")
+        if not isinstance(desc, str) or not 1 <= len(desc) <= MAX_DESC_CHARS:
+            problems.append(f"{skill}: description must be 1-{MAX_DESC_CHARS} chars (is {len(desc)})")
         if body.count("\n") > MAX_BODY_LINES:
             problems.append(f"{skill}: body over {MAX_BODY_LINES} lines")
         if len(body.encode("utf-8")) > MAX_BODY_BYTES:
