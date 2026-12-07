@@ -81,6 +81,6 @@ public interface IRemoteSettings
 
 ## Sources
 
-- Unity: [Application.persistentDataPath](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/application/persistentdatapath.md), [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html), [OnApplicationPause](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnApplicationPause.html), [SystemInfo.deviceUniqueIdentifier](https://docs.unity3d.com/ScriptReference/SystemInfo-deviceUniqueIdentifier.html), [Remote Config](https://docs.unity3d.com/Packages/com.unity.remote-config@4.2/manual/index.html)
+- Unity: [Application.persistentDataPath](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/application/persistentdatapath.md), [JsonUtility](https://docs.unity3d.com/ScriptReference/JsonUtility.html), [OnApplicationPause](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnApplicationPause.html), [SystemInfo.deviceUniqueIdentifier](https://docs.unity3d.com/ScriptReference/SystemInfo-deviceUniqueIdentifier.html), [Remote Config](https://docs.unity3d.com/Packages/com.unity.remote-config@4.2/manual/index.html)
 - .NET: [HMACSHA256](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.hmacsha256), [Aes](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes)
 - The envelope layout, merge order and safe-point rule are common practice.

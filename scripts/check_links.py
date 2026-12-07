@@ -26,7 +26,8 @@ def collect(root):
     for f in files:
         for m in URL_RE.finditer(f.read_text(encoding="utf-8")):
             url = m.group(0).rstrip(".,;:")
-            if any(s in url for s in SKIP) or url.endswith("://github.com/"):
+            # Links into this repo point at main, so they 404 for skills a PR adds; the validator checks relative links.
+            if any(s in url for s in SKIP) or url.endswith("://github.com/") or "bilgehandk/Unity-GameDev-Skills" in url:
                 continue
             urls.setdefault(url, set()).add(str(f.relative_to(root)))
     return urls

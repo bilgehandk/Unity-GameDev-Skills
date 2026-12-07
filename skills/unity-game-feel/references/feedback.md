@@ -70,9 +70,9 @@ Cinemachine 3 uses the namespace `Unity.Cinemachine`.
 
 ## Sources
 
-- [Time.timeScale](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/time/timescale.md), [Time.unscaledDeltaTime](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/time/unscaleddeltatime.md)
+- [Time.timeScale](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/time/timescale.md), [Time.unscaledDeltaTime](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/time/unscaleddeltatime.md)
 - [CinemachineImpulseSource](https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineImpulseSource.html), [CinemachineImpulseListener](https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineImpulseListener.html)
-- [Handheld.Vibrate](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/handheld/vibrate.md), [Android haptics principles](https://developer.android.com/develop/ui/views/haptics/haptics-principles)
+- [Handheld.Vibrate](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/handheld/vibrate.md), [Android haptics principles](https://developer.android.com/develop/ui/views/haptics/haptics-principles)
 - [Game Accessibility Guidelines: flicker](https://gameaccessibilityguidelines.com/avoid-flickering-images-and-repetitive-patterns/)
 - "Juice It or Lose It" (Jonasson & Purho, [GDC 2012](https://gdcvault.com/play/1016487/Juice-It-or-Lose)), "The Art of Screenshake" (Nijman, INDIGO 2013)
 - The hit-stop lengths, squash values, particle counts and pitch ranges are common practice values. Tune them by feel.

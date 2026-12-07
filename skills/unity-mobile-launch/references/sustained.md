@@ -73,5 +73,5 @@ At least one low-end Android phone (2–3 GB RAM, the oldest GPU you support), o
 ## Sources
 
 - Unity: [Adaptive Performance](https://docs.unity3d.com/Manual/adaptive-performance/introduction.html), [performance optimization strategies](https://docs.unity3d.com/Manual/adaptive-performance/performance-optimization-strategies.html), [track timing and thermal data](https://docs.unity3d.com/Manual/adaptive-performance/track-timing-thermal-data.html), [WarningLevel](https://docs.unity3d.com/ScriptReference/AdaptivePerformance.WarningLevel.html), [Optimize for user preferences (game mode)](https://docs.unity3d.com/Manual/android-optimize-for-user-preferences.html), [AndroidGameMode](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/android/androidgamemode.md)
-- Android: [Game mode API](https://developer.android.com/games/gamemode), [ADPF](https://developer.android.com/games/optimize/adpf)
+- Android: [Game mode API](https://developer.android.com/games/optimize/adpf/gamemode/gamemode-api), [ADPF](https://developer.android.com/games/optimize/adpf)
 - The soak-test steps and pass threshold are common practice, not a platform rule.
