@@ -10,6 +10,8 @@ This repo is a collection of Agent Skills for Unity game development. `skills/<n
 - Each rule cites an official source (Unity docs for the version, Apple HIG, Android docs). Mark anything unverified.
 - Write C# for Unity 6. Note 2022.3 differences only where an API changed.
 - State the target behaviour, and keep prohibitions for real guardrails.
+- Add `evals/<name>.json` with at least 10 prompts that should load the skill and 10 near misses with the skill that should load instead (see `evals/README.md`). When a description changes, update the evals of every skill it names in "Not for".
+- Add the skill to the `unity-gamedev` router, both READMEs, `docs/index.html` (English and the TR dictionary) and `docs/llms.txt`.
 
 ## Check before you commit
 

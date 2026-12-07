@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unity GameDev Skills: Agent Skills for Claude Code, Cursor, Codex and Gemini CLI</title>
-<meta name="description" content="Open-source Agent Skills for Unity game development: clean C# and performance, uGUI from a mockup, safe area and notch, mobile UI, game design docs, game feel, profiling and architecture. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot and Windsurf.">
-<meta name="keywords" content="Unity, Unity 6, agent skills, Claude Code skills, Cursor rules, Codex skills, Gemini CLI extension, GitHub Copilot, Unity AI, game development, uGUI, safe area, Canvas Scaler, mobile UI, Unity performance, Unity clean code, SKILL.md">
+<meta name="description" content="Open-source Agent Skills for Unity game development, for mobile casual and desktop games: clean C# and performance, uGUI from a mockup, safe area and notch, mobile UI, accessibility, desktop graphics settings, key rebinding, mobile launch readiness, casual meta systems, game design docs, game feel, profiling and architecture. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot and Windsurf.">
+<meta name="keywords" content="Unity, Unity 6, agent skills, Claude Code skills, Cursor rules, Codex skills, Gemini CLI extension, GitHub Copilot, Unity AI, game development, uGUI, safe area, Canvas Scaler, mobile UI, Unity performance, Unity clean code, game accessibility, Unity graphics settings, Input System rebinding, Adaptive Performance, SKILL.md">
 <link rel="canonical" href="https://bilgehandk.github.io/Unity-GameDev-Skills/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Unity GameDev Skills">
@@ -192,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <div class="wrap hero">
     <div>
       <h1 data-i18n="hero.title">Unity know-how for your AI coding agent.</h1>
-      <p class="lede" data-i18n="hero.lede">Ten open Agent Skills that make Claude Code, Cursor, Codex, Gemini CLI and Copilot write Unity games the way a senior engineer would: leak-free C#, pixel-accurate UI that respects the notch, real profiling, and a design doc before the first line of code.</p>
+      <p class="lede" data-i18n="hero.lede">Fifteen open Agent Skills that make Claude Code, Cursor, Codex, Gemini CLI and Copilot build Unity games the way a senior engineer would, on phones and on desktop: leak-free C#, pixel-accurate UI that respects the notch, accessibility options, graphics settings and key rebinding, fast launches, real profiling, and a design doc before the first line of code.</p>
       <div class="install sheet" id="install">
         <div class="tabs" role="tablist" aria-label="Choose your agent">
           <button class="tab" role="tab" aria-selected="true" data-cmd="any" data-i18n="tab.any">Any agent</button>
@@ -227,7 +227,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <p class="sub" data-i18n="why.sub">AI-written Unity code usually compiles. It also tends to subscribe to events and never unsubscribe, call GetComponent every frame, allocate garbage in Update, put buttons under the Dynamic Island and stretch a 16:9 mockup across a 21:9 phone. These skills turn those habits into checks.</p>
       <div class="why sheet">
         <div><h3 data-i18n="why.1t">Sourced, not guessed</h3><p data-i18n="why.1">Every rule links to the Unity 6 manual, Apple HIG or Android docs. Anything unverified is marked as such.</p></div>
-        <div><h3 data-i18n="why.2t">Light on context</h3><p data-i18n="why.2">About 1,000 tokens always loaded for all ten skills. Detail loads only for the step that needs it.</p></div>
+        <div><h3 data-i18n="why.2t">Light on context</h3><p data-i18n="why.2">About 1,700 tokens always loaded for all fifteen skills. Detail loads only for the step that needs it.</p></div>
         <div><h3 data-i18n="why.3t">One source, every agent</h3><p data-i18n="why.3">Plain SKILL.md folders in the open Agent Skills format. No per-agent copies to drift apart.</p></div>
         <div><h3 data-i18n="why.4t">Ends with a check</h3><p data-i18n="why.4">Each skill finishes with a verification step and a report format, so you get numbers and file:line findings.</p></div>
       </div>
@@ -248,17 +248,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="group"><h3 data-i18n="g.build">Build</h3>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-clean-code">unity-clean-code</a><p><span data-i18n="s.clean">24 rules with a scanner: event leaks, Inspector references, Update cost, GC allocations, pooling, SOLID.</span><q data-i18n="s.clean.q">Review the scripts in Assets/Scripts/Enemy.</q></p></div>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-pixel-art">unity-pixel-art</a><p><span data-i18n="s.pixel">Pixel Perfect Camera, sprite import, grid snapping and Cinemachine for crisp retro art.</span><q data-i18n="s.pixel.q">My pixel art is blurry and jitters when the camera moves.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-input-rebinding">unity-input-rebinding</a><p><span data-i18n="s.rebind">Input System remapping for keyboard, mouse and gamepad: composites, conflicts, saved overrides, device prompts, menus without a mouse.</span><q data-i18n="s.rebind.q">Let players rebind keys and show gamepad prompts.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-casual-meta">unity-casual-meta</a><p><span data-i18n="s.meta">Local-first casual meta: versioned saves, remote tuning with offline defaults, onboarding, daily rewards and timers that survive clock changes.</span><q data-i18n="s.meta.q">Add daily rewards and a first-session tutorial.</q></p></div>
       </div>
 
       <div class="group"><h3>UI</h3>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-ui-from-reference">unity-ui-from-reference</a><p><span data-i18n="s.ref">Mockup to uGUI within ±2 px: reference resolution, Canvas Scaler match, anchors from measurements, 9-slice, TMP sizes, screenshot diff.</span><q data-i18n="s.ref.q">Build this menu from menu.png (1080×1920).</q></p></div>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-safe-area">unity-safe-area</a><p><span data-i18n="s.safe">Notch, Dynamic Island, cutouts and home indicator for uGUI and UI Toolkit, with ready-to-use fitter scripts.</span><q data-i18n="s.safe.q">The pause button is hidden under the notch.</q></p></div>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-mobile-ui">unity-mobile-ui</a><p><span data-i18n="s.mobile">Touch targets, thumb reach, 4:3 to 21:9, keyboard, Android back, and canvas performance.</span><q data-i18n="s.mobile.q">Buttons are hard to tap and the shop screen lags.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-game-accessibility">unity-game-accessibility</a><p><span data-i18n="s.a11y">Text scaling, subtitles and captions, contrast, colour-blind cues, flashes and motion, hold alternatives, OS settings and screen readers.</span><q data-i18n="s.a11y.q">Add subtitles, bigger text and a colour-blind mode.</q></p></div>
       </div>
 
       <div class="group"><h3 data-i18n="g.polish">Polish and ship</h3>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-game-feel">unity-game-feel</a><p><span data-i18n="s.feel">Hit stop, Cinemachine impulse shake, squash and stretch, tweens, audio variation, haptics, coyote time, with accessibility toggles.</span><q data-i18n="s.feel.q">Combat feels flat. Add some juice.</q></p></div>
         <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-performance-profiling">unity-performance-profiling</a><p><span data-i18n="s.perf">Frame budgets, on-device Profiler, CPU or GPU bound, Frame Debugger, GPU Resident Drawer, textures, thermal.</span><q data-i18n="s.perf.q">It drops to 40 fps on my Pixel 6 and gets hot.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-desktop-settings">unity-desktop-settings</a><p><span data-i18n="s.desk">PC, Mac, Linux and Steam Deck options: window modes, resolutions and refresh rates, vsync and cap, presets, render scale with STP or FSR, apply and revert.</span><q data-i18n="s.desk.q">Add a graphics menu to my Steam game.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-mobile-launch">unity-mobile-launch</a><p><span data-i18n="s.launch">Cold start and reportFullyDrawn, download size with AAB, ASTC and asset packs, heat and battery saver with Adaptive Performance, soak tests.</span><q data-i18n="s.launch.q">The game takes 7 seconds to start and the phone gets hot.</q></p></div>
       </div>
     </div>
   </section>
@@ -268,8 +273,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <h2 data-i18n="tok.title">How it stays cheap</h2>
       <p class="sub" data-i18n="tok.sub">Skills load in layers. Your agent pays for a layer only when the task reaches it.</p>
       <ol class="tiers">
-        <li><div><strong data-i18n="tok.1">Always loaded</strong><small data-i18n="tok.1s">Name and description of each skill</small></div><div class="meter"><b style="width:18%"></b></div><div class="num">≈ 1,000 <span data-i18n="tok.u">tokens</span></div></li>
-        <li><div><strong data-i18n="tok.2">When a skill fires</strong><small data-i18n="tok.2s">Its SKILL.md, capped at 8 KB</small></div><div class="meter"><b style="width:38%"></b></div><div class="num">500–1,900</div></li>
+        <li><div><strong data-i18n="tok.1">Always loaded</strong><small data-i18n="tok.1s">Name and description of each skill</small></div><div class="meter"><b style="width:18%"></b></div><div class="num">≈ 1,700 <span data-i18n="tok.u">tokens</span></div></li>
+        <li><div><strong data-i18n="tok.2">When a skill fires</strong><small data-i18n="tok.2s">Its SKILL.md, capped at 8 KB</small></div><div class="meter"><b style="width:38%"></b></div><div class="num">600–1,900</div></li>
         <li><div><strong data-i18n="tok.3">When a step needs it</strong><small data-i18n="tok.3s">One reference file</small></div><div class="meter"><b style="width:26%"></b></div><div class="num">350–2,300</div></li>
         <li><div><strong data-i18n="tok.4">Never read</strong><small data-i18n="tok.4s">Scripts are run or copied</small></div><div class="meter"><b style="width:0"></b></div><div class="num">0</div></li>
       </ol>
@@ -319,6 +324,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <details><summary data-i18n="faq.3q">Will it rewrite my project?</summary><p data-i18n="faq.3a">Review skills report findings first and change code only when you ask. When a fix renames a serialized field, it adds FormerlySerializedAs so Inspector values survive.</p></details>
       <details><summary data-i18n="faq.4q">Which render pipeline and UI framework do the skills assume?</summary><p data-i18n="faq.4a">They follow what your project already uses. Rendering advice is URP-first with notes for Built-in. UI skills build uGUI and give UI Toolkit equivalents where they differ.</p></details>
       <details><summary data-i18n="faq.5q">Can I contribute a skill?</summary><p data-i18n="faq.5a">Yes. Read AGENTS.md in the repo: spec-only frontmatter, a short description with triggers, a body under 8 KB, a source for every rule, and the validator must pass.</p></details>
+      <details><summary data-i18n="faq.6q">I make mobile casual games. I make desktop games. Which skills are mine?</summary><p data-i18n="faq.6a">Both start with the design doc, architecture and clean-code skills. Mobile casual adds safe area, mobile UI, casual meta and mobile launch. Desktop adds desktop settings, key rebinding and the desktop notes in the UI and profiling skills. Accessibility applies to both. The router skill picks them in order for you.</p></details>
       <a class="btn" href="https://github.com/bilgehandk/Unity-GameDev-Skills" data-i18n="cta.gh">Star it on GitHub</a><a class="btn alt" href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills" data-i18n="cta.read">Read the skills</a>
     </div>
   </section>
@@ -345,7 +351,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   var TR = {
     "nav.install":"Kurulum","nav.faq":"SSS","ag.claude":"Plugin (Claude Code yönetir); elle kopyalar şuraya:","tab.any":"Her ajan","nav.skills":"Skill'ler","nav.tokens":"Token",
     "hero.title":"AI kod ajanın için Unity uzmanlığı.",
-    "hero.lede":"Claude Code, Cursor, Codex, Gemini CLI ve Copilot'a Unity oyunlarını kıdemli bir mühendis gibi yazdıran on açık Agent Skill: sızıntısız C#, çentiğe saygılı ve piksel doğruluğunda UI, gerçek profilleme ve ilk satır koddan önce bir tasarım dokümanı.",
+    "hero.lede":"Claude Code, Cursor, Codex, Gemini CLI ve Copilot'a Unity oyunlarını telefonda ve masaüstünde kıdemli bir mühendis gibi geliştirten on beş açık Agent Skill: sızıntısız C#, çentiğe saygılı ve piksel doğruluğunda UI, erişilebilirlik ayarları, grafik ayarları ve tuş atama, hızlı açılış, gerçek profilleme ve ilk satır koddan önce bir tasarım dokümanı.",
     "copy":"Kopyala","copied":"Kopyalandı",
     "note.any":"Kurulu ajanlarını bulur ve skill'leri her birine bağlar.",
     "note.claude":"Claude Code içinde çalıştır. İki komut, bir plugin.",
@@ -357,7 +363,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     "why.title":"Ajanların buna neden ihtiyacı var",
     "why.sub":"Yapay zekânın yazdığı Unity kodu genelde derlenir. Ama event'e abone olup çıkmaz, her karede GetComponent çağırır, Update'te çöp üretir, butonları Dynamic Island'ın altına koyar ve 16:9 mockup'ı 21:9 telefonda gerer. Bu skill'ler bu alışkanlıkları kontrole çevirir.",
     "why.1t":"Tahmin değil, kaynak","why.1":"Her kural Unity 6 kılavuzuna, Apple HIG'e ya da Android dokümanına bağlanır. Doğrulanmamış olan açıkça belirtilir.",
-    "why.2t":"Context'e hafif","why.2":"On skill için sürekli yüklenen kısım yaklaşık 1.000 token. Ayrıntı sadece ihtiyaç duyan adımda yüklenir.",
+    "why.2t":"Context'e hafif","why.2":"On beş skill için sürekli yüklenen kısım yaklaşık 1.700 token. Ayrıntı sadece ihtiyaç duyan adımda yüklenir.",
     "why.3t":"Tek kaynak, her ajan","why.3":"Açık Agent Skills formatında düz SKILL.md klasörleri. Birbirinden kopacak ajan başına kopyalar yok.",
     "why.4t":"Kontrolle biter","why.4":"Her skill bir doğrulama adımı ve rapor formatıyla biter. Sonuçta sayılar ve dosya:satır bulguları alırsın.",
     "skills.title":"Skill'ler","skills.sub":"Ajanın ne dediğine bakıp doğru skill'i seçer. Adlarını söylemen gerekmez.",
@@ -372,6 +378,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     "s.mobile":"Dokunma alanları, başparmak erişimi, 4:3'ten 21:9'a, klavye, Android geri tuşu ve canvas performansı.","s.mobile.q":"Butonlara basmak zor ve mağaza ekranı kasıyor.",
     "s.feel":"Hit stop, Cinemachine impulse ile sarsıntı, squash ve stretch, tween, ses varyasyonu, haptik, coyote time ve erişilebilirlik ayarları.","s.feel.q":"Dövüş yavan hissettiriyor. Biraz juice ekle.",
     "s.perf":"Kare bütçesi, cihazda Profiler, CPU mu GPU mu darboğaz, Frame Debugger, GPU Resident Drawer, dokular, ısınma.","s.perf.q":"Pixel 6'da 40 FPS'e düşüyor ve ısınıyor.",
+    "s.rebind":"Klavye, fare ve gamepad için Input System ile tuş atama: composite'ler, çakışmalar, kaydedilen atamalar, cihaz ikonları, faresiz menüler.","s.rebind.q":"Oyuncular tuşları değiştirebilsin, gamepad ikonları görünsün.",
+    "s.meta":"Yerel öncelikli casual meta: sürümlü kayıt, çevrimdışı varsayılanlarla uzaktan ayar, onboarding, saat değişikliğine dayanıklı günlük ödül ve zamanlayıcılar.","s.meta.q":"Günlük ödül ve ilk oturum eğitimi ekle.",
+    "s.a11y":"Yazı ölçekleme, altyazı, kontrast, renk körlüğü ipuçları, flaş ve hareket, basılı tutma alternatifleri, sistem ayarları ve ekran okuyucular.","s.a11y.q":"Altyazı, büyük yazı ve renk körlüğü modu ekle.",
+    "s.desk":"PC, Mac, Linux ve Steam Deck ayarları: pencere modları, çözünürlük ve yenileme hızı, vsync ve sınır, preset'ler, STP ya da FSR ile render ölçeği, uygula ve geri al.","s.desk.q":"Steam oyunuma grafik menüsü ekle.",
+    "s.launch":"Soğuk açılış ve reportFullyDrawn, AAB, ASTC ve asset pack'lerle indirme boyutu, Adaptive Performance ile ısınma ve pil tasarrufu, uzun oturum testleri.","s.launch.q":"Oyun 7 saniyede açılıyor ve telefon ısınıyor.",
     "tok.title":"Nasıl ucuz kalıyor","tok.sub":"Skill'ler katman katman yüklenir. Ajanın bir katmanın bedelini sadece görev o katmana ulaşınca öder.",
     "tok.1":"Her zaman yüklü","tok.1s":"Her skill'in adı ve açıklaması","tok.2":"Skill tetiklenince","tok.2s":"SKILL.md dosyası, en fazla 8 KB","tok.3":"Bir adım ihtiyaç duyunca","tok.3s":"Tek bir referans dosyası","tok.4":"Hiç okunmaz","tok.4s":"Script'ler çalıştırılır ya da kopyalanır","tok.u":"token",
     "anat.title":"Her görev skill'i aynı yapıda","anat.sub":"Tahmin edilebilir bir yol, hangi model çalıştırırsa çalıştırsın tahmin edilebilir sonuç verir.",
@@ -383,6 +394,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     "faq.3q":"Projemi baştan mı yazar?","faq.3a":"İnceleme yapan skill'ler önce bulguları raporlar, kodu sadece sen istersen değiştirir. Bir düzeltme serialize edilmiş bir alanın adını değiştirirse, Inspector değerleri kaybolmasın diye FormerlySerializedAs ekler.",
     "faq.4q":"Skill'ler hangi render pipeline'ı ve UI framework'ünü varsayar?","faq.4a":"Projende ne kullanılıyorsa onu takip eder. Render tavsiyeleri önce URP içindir, Built-in için notlar vardır. UI skill'leri uGUI ile kurar, farklı olduğu yerlerde UI Toolkit karşılıklarını verir.",
     "faq.5q":"Skill ekleyebilir miyim?","faq.5a":"Evet. Repodaki AGENTS.md dosyasını oku: sadece spec frontmatter'ı, tetikleyici kelimeler içeren kısa bir açıklama, 8 KB altında bir gövde, her kural için bir kaynak. Doğrulama script'i de geçmeli.",
+    "faq.6q":"Mobil casual oyun yapıyorum. Masaüstü oyun yapıyorum. Hangi skill'ler benim için?","faq.6a":"İkisi de tasarım dokümanı, mimari ve temiz kod skill'leriyle başlar. Mobil casual'a safe area, mobil UI, casual meta ve mobil yayına hazırlık eklenir. Masaüstüne masaüstü ayarları, tuş atama ve UI ile profilleme skill'lerindeki masaüstü notları eklenir. Erişilebilirlik ikisi için de geçerli. Router skill'i bunları senin için sırayla seçer.",
     "cta.gh":"GitHub'da yıldızla","cta.read":"Skill'leri oku",
     "foot.1":"MIT lisanslı. Unity, Unity Technologies'in ticari markasıdır. Unity Technologies ile bağlantılı değildir."
   };
