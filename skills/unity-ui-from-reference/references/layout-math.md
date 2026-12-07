@@ -7,6 +7,7 @@
 - [Formulas](#formulas)
 - [Nested elements](#nested-elements)
 - [Layout Groups](#layout-groups)
+- [Sources](#sources)
 
 ## Element table
 
@@ -57,3 +58,10 @@ Measure children relative to their parent's top-left corner (child x − parent 
 ## Layout Groups
 
 Use `HorizontalLayoutGroup`, `VerticalLayoutGroup` or `GridLayoutGroup` only where the item count changes, such as lists, inventories and tabs. Set `spacing` and `padding` from the mockup gaps. For fixed screens, plain anchors are faster and match the mockup exactly, because Layout Groups rebuild and call `GetComponent` on every child whenever something changes.
+
+## Sources
+
+- [Designing UI for multiple resolutions](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/HOWTO-UIMultiResolution.html): anchors to corners and edges
+- [RectTransform](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/recttransform.md): `anchorMin`, `anchorMax`, `pivot`, `anchoredPosition`, `sizeDelta`, `offsetMin`, `offsetMax`
+- [Unity UI optimization tips](https://unity.com/how-to/unity-ui-optimization-tips): Layout Group cost
+- The formulas are derived from the RectTransform definitions. The worked example checks them.

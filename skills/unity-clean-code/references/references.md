@@ -62,6 +62,8 @@ void Awake() => body = GetComponent<Rigidbody>();
 
 ## Sources
 
+Replace `<VERSION>` with the major.minor version from `ProjectSettings/ProjectVersion.txt`, such as `6000.0`.
+
 - [Script serialization rules](https://docs.unity.com/en-us/engine/<VERSION>/manual/programming-environment/code-reload-serialization/script-serialization/rules.md)
 - [SerializeField](https://docs.unity.com/en-us/engine/<VERSION>/script-reference/unityengine/serializefield.md), [FormerlySerializedAsAttribute](https://docs.unity.com/en-us/engine/<VERSION>/script-reference/unityengine/serialization/formerlyserializedasattribute.md)
 - [MonoBehaviour.OnValidate](https://docs.unity.com/en-us/engine/<VERSION>/script-reference/unityengine/monobehaviour/onvalidate.md), [Reset](https://docs.unity.com/en-us/engine/<VERSION>/script-reference/unityengine/monobehaviour/reset.md)

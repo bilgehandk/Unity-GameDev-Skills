@@ -38,10 +38,13 @@ public sealed class SafeAreaFitter : MonoBehaviour
         }
     }
 
-    void OnValidate()
+#if UNITY_EDITOR
+    // Changing a RectTransform inside OnValidate logs SendMessage warnings, so defer it.
+    void OnValidate() => UnityEditor.EditorApplication.delayCall += () =>
     {
-        if (isActiveAndEnabled && rect != null) Apply();
-    }
+        if (this != null && isActiveAndEnabled && rect != null) Apply();
+    };
+#endif
 
     void Apply()
     {

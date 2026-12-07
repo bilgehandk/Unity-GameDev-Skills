@@ -1,6 +1,6 @@
 ---
 name: unity-gamedev
-description: "Entry point for Unity game development: picks which Unity skill to load for a game idea, a new feature, UI, performance or code-quality task. Use when the user asks to make or plan a Unity game or feature and no more specific Unity skill clearly applies."
+description: "Entry point for Unity game development: picks which Unity skill to load for a game idea, a new feature, UI, performance or code-quality task. Use when the user asks to make or plan a Unity game or feature and no more specific Unity skill clearly applies. Not for a task one Unity skill already covers."
 license: MIT
 compatibility: Unity 6 (6000.0+). Any agent that reads Agent Skills (SKILL.md).
 metadata:

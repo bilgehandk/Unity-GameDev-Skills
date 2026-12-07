@@ -85,6 +85,8 @@ void Awake() => pool = new ObjectPool<Bullet>(
 
 ## Sources
 
+Replace `<VERSION>` with the major.minor version from `ProjectSettings/ProjectVersion.txt`, such as `6000.0`.
+
 - [Programming best practices](https://docs.unity.com/en-us/engine/<VERSION>/manual/scripting/get-started/programming-best-practices.md): no LINQ or reflection in hot paths
 - [Optimizing code for managed memory](https://docs.unity.com/en-us/engine/<VERSION>/manual/analysis/performance-memory/managed-memory/optimizing-code-managed-memory.md): sections on arrays, reference types, and reusable code
 - [Incremental garbage collection](https://docs.unity.com/en-us/engine/<VERSION>/manual/analysis/performance-memory/managed-memory/incremental-garbage-collection.md)

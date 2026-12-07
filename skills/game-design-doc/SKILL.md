@@ -1,6 +1,6 @@
 ---
 name: game-design-doc
-description: "Turns a game idea into a one-page game design document before any code: concept, core loop verbs, win and lose conditions, MoSCoW scope, pillars, MDA aesthetics, economy sources and sinks, milestones and a playtest plan. Use when the user has a game idea, asks for a GDD, scope or core loop, wants to plan a prototype or vertical slice, or a project keeps growing without a goal."
+description: "Turns a game idea into a one-page game design document before any code: concept, core loop verbs, win and lose conditions, MoSCoW scope, pillars, MDA aesthetics, economy sources and sinks, milestones and a playtest plan. Use when the user has a game idea, asks for a GDD, scope or core loop, wants to plan a prototype or vertical slice, or a project keeps growing without a goal. Not for project setup (unity-project-architecture)."
 license: MIT
 compatibility: Engine-agnostic design; milestones assume Unity 6. Any agent that reads Agent Skills.
 metadata:

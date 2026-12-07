@@ -4,6 +4,7 @@ using UnityEngine.UIElements;
 /// <summary>
 /// Pads a UIDocument's root (or the element named <see cref="targetName"/>) by the safe-area insets,
 /// converted from screen pixels to panel units. Keep full-screen backgrounds in another element or document.
+/// The target is resolved lazily, because UIDocument may build (or rebuild) its root after this OnEnable.
 /// </summary>
 [DisallowMultipleComponent]
 [RequireComponent(typeof(UIDocument))]
@@ -12,24 +13,36 @@ public sealed class SafeAreaPanel : MonoBehaviour
     [Tooltip("Element to pad. Empty = the document's root element.")]
     [SerializeField] string targetName = "";
 
+    UIDocument document;
     VisualElement target;
     Rect lastSafeArea;
     Vector2Int lastScreenSize;
 
-    void OnEnable()
-    {
-        var root = GetComponent<UIDocument>().rootVisualElement;
-        target = string.IsNullOrEmpty(targetName) ? root : root.Q(targetName);
-        target?.RegisterCallback<GeometryChangedEvent>(OnGeometryChanged);
-        Apply();
-    }
+    void OnEnable() => document = GetComponent<UIDocument>();
 
-    void OnDisable() => target?.UnregisterCallback<GeometryChangedEvent>(OnGeometryChanged);
+    void OnDisable() => SetTarget(null);
 
     void Update()
     {
-        if (Screen.safeArea != lastSafeArea || Screen.width != lastScreenSize.x || Screen.height != lastScreenSize.y)
+        VisualElement root = document != null ? document.rootVisualElement : null;
+        VisualElement wanted = root == null ? null
+            : string.IsNullOrEmpty(targetName) ? root : root.Q(targetName);
+        if (wanted != target)
+        {
+            SetTarget(wanted);
             Apply();
+        }
+        else if (Screen.safeArea != lastSafeArea || Screen.width != lastScreenSize.x || Screen.height != lastScreenSize.y)
+        {
+            Apply();
+        }
+    }
+
+    void SetTarget(VisualElement element)
+    {
+        target?.UnregisterCallback<GeometryChangedEvent>(OnGeometryChanged);
+        target = element;
+        target?.RegisterCallback<GeometryChangedEvent>(OnGeometryChanged);
     }
 
     void OnGeometryChanged(GeometryChangedEvent _) => Apply();

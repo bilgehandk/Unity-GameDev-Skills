@@ -103,6 +103,8 @@ For heavy math on many items (boids, pathfinding grids, mesh generation), move t
 
 ## Sources
 
+Replace `<VERSION>` with the major.minor version from `ProjectSettings/ProjectVersion.txt`, such as `6000.0`.
+
 - [Programming best practices (Unity 6)](https://docs.unity.com/en-us/engine/<VERSION>/manual/scripting/get-started/programming-best-practices.md): no LINQ or reflection in hot paths, `Destroy` over `DestroyImmediate`, no `Task.Result` on the main thread
 - [Optimize per-frame events](https://docs.unity.com/en-us/engine/<VERSION>/manual/scripting/managing-update-order/events-per-frame-optimization.md)
 - [Performance optimization best practices (how-to)](https://unity.com/how-to/best-practices-performance-optimization-unity)

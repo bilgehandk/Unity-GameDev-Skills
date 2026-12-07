@@ -1,6 +1,6 @@
 ---
 name: unity-game-feel
-description: "Adds juice and game feel in Unity: hit stop with Time.timeScale and unscaled time, Cinemachine 3 impulse screen shake, squash and stretch, tweens and easing, particles, audio pitch variation, haptics, coyote time and input buffering, with accessibility toggles. Use when the game feels flat, stiff, floaty or unresponsive, or when adding impact and feedback to actions."
+description: "Adds juice and game feel in Unity: hit stop with Time.timeScale and unscaled time, Cinemachine 3 impulse screen shake, squash and stretch, tweens and easing, particles, audio pitch variation, haptics, coyote time and input buffering, with accessibility toggles. Use when the game feels flat, stiff, floaty or unresponsive, or when adding impact and feedback to actions. Not for frame-rate problems (unity-performance-profiling)."
 license: MIT
 compatibility: Unity 6 (6000.0+); Cinemachine 3.x (namespace Unity.Cinemachine). Works from files alone.
 metadata:

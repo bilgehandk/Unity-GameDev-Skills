@@ -55,6 +55,8 @@ Split large projects into `.asmdef` assemblies by feature or layer, such as Runt
 
 ## Sources
 
+Replace `<VERSION>` with the major.minor version from `ProjectSettings/ProjectVersion.txt`, such as `6000.0`.
+
 - [Level up your code with design patterns and SOLID (Unity 6 e-book)](https://unity.com/resources/design-patterns-solid-ebook), [Learn course](https://learn.unity.com/course/design-patterns-unity-6)
 - [Create modular game architecture with ScriptableObjects (Unity 6 e-book)](https://unity.com/resources/create-modular-game-architecture-scriptableobjects-unity-6)
 - [C# style guide (Unity 6 e-book)](https://unity.com/resources/c-sharp-style-guide-unity-6), [Naming and code style tips](https://unity.com/how-to/naming-and-code-style-tips-c-scripting-unity)

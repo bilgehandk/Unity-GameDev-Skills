@@ -177,7 +177,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <a href="#install" data-i18n="nav.install">Install</a>&nbsp;&nbsp;
       <a href="#skills" data-i18n="nav.skills">Skills</a>&nbsp;&nbsp;
       <a href="#tokens" data-i18n="nav.tokens">Tokens</a>&nbsp;&nbsp;
-      <a href="#faq">FAQ</a>&nbsp;&nbsp;
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>&nbsp;&nbsp;
       <a href="https://github.com/bilgehandk/Unity-GameDev-Skills">GitHub</a>
     </nav>
     <div class="toggles" role="group" aria-label="Language">
@@ -298,7 +298,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <table class="tbl">
           <thead><tr><th data-i18n="ag.h1">Agent</th><th data-i18n="ag.h2">Install</th><th data-i18n="ag.h3">Reads skills from</th></tr></thead>
           <tbody>
-            <tr><td>Claude Code</td><td><code>/plugin marketplace add bilgehandk/Unity-GameDev-Skills</code></td><td><code>.claude/skills</code></td></tr>
+            <tr><td>Claude Code</td><td><code>/plugin marketplace add bilgehandk/Unity-GameDev-Skills</code></td><td><span data-i18n="ag.claude">Plugin (managed by Claude Code); manual copies go in</span> <code>.claude/skills</code></td></tr>
             <tr><td>Cursor</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a cursor</code></td><td><code>.agents/skills</code>, <code>.cursor/skills</code></td></tr>
             <tr><td>OpenAI Codex</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a codex</code></td><td><code>.agents/skills</code></td></tr>
             <tr><td>Gemini CLI</td><td><code>gemini extensions install https://github.com/bilgehandk/Unity-GameDev-Skills</code></td><td><code>.gemini/skills</code>, <code>.agents/skills</code></td></tr>
@@ -343,7 +343,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     copilot:{c:"npx skills add "+REPO+" -a github-copilot", n:"note.copilot"}
   };
   var TR = {
-    "nav.install":"Kurulum","tab.any":"Her ajan","nav.skills":"Skill'ler","nav.tokens":"Token",
+    "nav.install":"Kurulum","nav.faq":"SSS","ag.claude":"Plugin (Claude Code yönetir); elle kopyalar şuraya:","tab.any":"Her ajan","nav.skills":"Skill'ler","nav.tokens":"Token",
     "hero.title":"AI kod ajanın için Unity uzmanlığı.",
     "hero.lede":"Claude Code, Cursor, Codex, Gemini CLI ve Copilot'a Unity oyunlarını kıdemli bir mühendis gibi yazdıran on açık Agent Skill: sızıntısız C#, çentiğe saygılı ve piksel doğruluğunda UI, gerçek profilleme ve ilk satır koddan önce bir tasarım dokümanı.",
     "copy":"Kopyala","copied":"Kopyalandı",

@@ -17,7 +17,7 @@ metadata:
 - In a review, don't edit the user's files unless they ask you to apply the fixes, because a change to a serialized field or a public API can break scenes and prefabs you can't see.
 - When you rename a serialized field, add `[FormerlySerializedAs("oldName")]`.
 - Do only what's asked. Leave formatting, naming, and unrelated files as they are.
-- Avoid long explanations.
+- Keep explanations to one line per finding.
 
 ## Full topic map
 

@@ -1,6 +1,8 @@
 # Controls feel
 
-Responsive controls matter more than any effect. These are common practice values, so tune them in playtests.
+Responsive controls matter more than any effect.
+
+**Unverified:** every number below is a common-practice starting value from platformer design talks and postmortems, not from an official source. Tune it in playtests. The API calls are from the [Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.18/manual/Workflows.html) and [Time](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/time.md) docs.
 
 ## Coyote time and jump buffer
 
