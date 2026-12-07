@@ -39,4 +39,4 @@ A child Canvas inherits the root scaler. Add a `CanvasScaler` only on root canva
 - [Canvas Scaler (uGUI 2.0)](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-CanvasScaler.html)
 - [Designing UI for multiple resolutions](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/HOWTO-UIMultiResolution.html)
 - [PanelSettings](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/uielements/panelsettings.md)
-- [uGUI or UI Toolkit](https://docs.unity.com/en-us/engine/6000.0/manual/uitoolkits/ui-system-compare.md): UI Toolkit for menus and HUDs in UI-heavy projects, uGUI for world-space UI, custom shaders, and Animation or Timeline integration
+- [Comparison of UI systems](https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/ui-system-compare.md): the recommendation differs between Unity 6 versions (see `unity-mobile-ui`, ui-toolkit-runtime.md). uGUI for world-space UI on older versions, custom shaders, and Animation or Timeline integration

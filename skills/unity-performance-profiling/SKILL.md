@@ -1,10 +1,10 @@
 ---
 name: unity-performance-profiling
-description: "Finds and fixes Unity performance problems by measurement: frame budgets, on-device Profiler, CPU vs GPU bound diagnosis, Frame Debugger, Memory Profiler, draw calls, SRP Batcher and GPU Resident Drawer, textures, mobile thermal headroom and build size. Use when the game is slow, stutters, spikes, overheats, runs out of memory or has a large build. Not for writing new code (unity-clean-code)."
+description: "Finds and fixes Unity performance problems by measurement: frame budgets, on-device Profiler, CPU vs GPU bound diagnosis, Frame Debugger, Memory Profiler, draw calls, SRP Batcher and GPU Resident Drawer, textures, mobile thermal headroom and build size. Use when the game is slow, stutters, spikes, overheats, runs out of memory or has a large build. Not for writing new code (unity-clean-code) or mobile launch prep (unity-mobile-launch)."
 license: MIT
 compatibility: Unity 6 (6000.0+), URP-first; Built-in notes. Works from files alone; uses a Unity MCP server or the Unity CLI for Profiler data when present.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   unity: "6000.0+"
 ---
 
@@ -22,7 +22,9 @@ metadata:
 
 - [Workflow](references/workflow.md): device profiling setup, reading the Timeline, markers, the bottleneck table, Memory Profiler, Project Auditor.
 - [Fixes](references/fixes.md): CPU (scripts, physics, UI), rendering (batching, SRP Batcher, GPU Resident Drawer, overdraw, cameras), textures, audio, build size, thermal.
+- [Desktop and Steam Deck](references/desktop.md): minimum and recommended specs, frame pacing, PSO and shader stutter, Graphics Jobs, resolution cost, VRAM.
 - For script-level fixes, such as allocations and `Update` cost, use the `unity-clean-code` skill. For UI rebuilds, use `unity-mobile-ui`.
+- Mobile start-up time, download size and heat over long sessions: `unity-mobile-launch`. Desktop quality presets and render scale: `unity-desktop-settings`.
 
 ## Procedure
 

@@ -4,7 +4,7 @@ description: "Sets up or restructures a Unity project's foundation: folder layou
 license: MIT
 compatibility: Unity 6 (6000.0+); 2022.3 compatible. Works from files alone; uses a Unity MCP server or the Unity CLI to create assets when present.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   unity: "6000.0+"
 ---
 
@@ -21,6 +21,7 @@ metadata:
 
 - [Structure](references/structure.md): folders, naming, assembly definitions, scene flow and bootstrap, ScriptableObject data and channels.
 - [Systems](references/systems.md): Input System, save and load, asset loading (Addressables vs Resources), version control.
+- [Platforms](references/platforms.md): Unity 6 Build Profiles, platform code behind interfaces, assemblies per platform, per-platform defaults.
 - [.gitignore template](assets/unity.gitignore) and [.gitattributes template](assets/unity.gitattributes).
 - Code-level rules (lifecycle, references, SOLID) are in the `unity-clean-code` skill.
 

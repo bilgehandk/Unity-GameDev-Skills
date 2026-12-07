@@ -58,6 +58,7 @@ Change text only when the value changes. Use `TMP_Text.SetText("{0}", value)` in
 - Use `ListView` (virtualized) for long lists.
 - Animate `translate`, `scale` and `rotate`, not `width` or `top`. Set the `UsageHints.DynamicTransform` hint on moving elements.
 - Rectangular masks are cheap. Rounded masks use the stencil, with at most 7 nested.
+- Data binding, batching and low-end device notes: [ui-toolkit-runtime.md](ui-toolkit-runtime.md).
 
 ## Sources
 

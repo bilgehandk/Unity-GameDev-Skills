@@ -1,0 +1,57 @@
+{
+  "skill": "unity-mobile-launch",
+  "should_trigger": [
+    "My Unity game takes 7 seconds to start on Android",
+    "Reduce the download size of my Android build",
+    "The phone overheats after 10 minutes of play",
+    "Prepare my mobile game for store launch",
+    "Call reportFullyDrawn at the right time",
+    "Set up Play Asset Delivery for later levels",
+    "Oyun açılışı çok yavaş, hızlandır",
+    "Use Adaptive Performance for thermal throttling",
+    "Respond to Android battery saver game mode",
+    "APK boyutu çok büyük, küçült"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Frame spikes in the boss fight",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Add daily rewards",
+      "route_to": "unity-casual-meta"
+    },
+    {
+      "prompt": "Set targetFrameRate for menus",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Set up Build Profiles",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Shader stutter on PC",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Notch covers the HUD",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Speed up my React Native app start",
+      "route_to": null
+    },
+    {
+      "prompt": "Optimize Android app startup in Kotlin",
+      "route_to": null
+    },
+    {
+      "prompt": "Reduce iOS app size for my Swift app",
+      "route_to": null
+    },
+    {
+      "prompt": "ASO tips for the Play Store",
+      "route_to": null
+    }
+  ]
+}

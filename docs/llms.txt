@@ -1,6 +1,6 @@
 # Unity GameDev Skills
 
-> Open Agent Skills (SKILL.md) for Unity 6 game development. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf and other agents. Install: `npx skills add bilgehandk/Unity-GameDev-Skills`.
+> Open Agent Skills (SKILL.md) for Unity 6 game development, mobile casual and desktop. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf and other agents. Install: `npx skills add bilgehandk/Unity-GameDev-Skills`.
 
 ## Skills
 - [unity-gamedev](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-gamedev/SKILL.md): router, picks the skill for a task
@@ -13,3 +13,8 @@
 - [unity-game-feel](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-game-feel/SKILL.md): hit stop, screen shake, tweens, haptics
 - [unity-performance-profiling](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-performance-profiling/SKILL.md): budgets, Profiler, CPU/GPU bound, draw calls
 - [unity-pixel-art](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-pixel-art/SKILL.md): Pixel Perfect Camera, sprite import
+- [unity-game-accessibility](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-game-accessibility/SKILL.md): text scaling, subtitles, contrast, colour-blind cues, remapping, screen readers
+- [unity-desktop-settings](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-desktop-settings/SKILL.md): PC, Mac, Linux, Steam Deck display and graphics settings, upscaling
+- [unity-input-rebinding](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-input-rebinding/SKILL.md): Input System rebinding, saved overrides, device prompts
+- [unity-mobile-launch](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-mobile-launch/SKILL.md): mobile cold start, download size, thermal and battery
+- [unity-casual-meta](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-casual-meta/SKILL.md): versioned saves, remote tuning, onboarding, daily rewards, timers

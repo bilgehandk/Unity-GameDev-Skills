@@ -85,7 +85,7 @@ On macOS the tool is at `/Applications/Unity/Hub/Editor/<version>/Unity.app/Cont
 ## Sources
 
 - [Input System workflows](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.18/manual/Workflows.html)
-- [Application.persistentDataPath](https://docs.unity.com/en-us/engine/current/script-reference/unityengine/application/persistentdatapath.md), [Newtonsoft Json package](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.2/manual/index.html)
-- [Managing assets at runtime](https://docs.unity.com/en-us/engine/current/manual/assets-and-media/assets-managing-runtime/introduction.md)
+- [Application.persistentDataPath](https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/application/persistentdatapath.md), [Newtonsoft Json package](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.2/manual/index.html)
+- [Managing assets at runtime](https://docs.unity.com/en-us/engine/6000.0/manual/assets-and-media/assets-managing-runtime/introduction.md)
 - [Smart merge](https://docs.unity.com/en-us/engine/6000.0/manual/get-started/project-configuration/version-control/smart-merge.md), [Version control settings](https://docs.unity.com/en-us/engine/6000.0/manual/unity-editor/editor-settings-reference/comp-manager-group/class-version-control-settings.md)
 - The atomic save pattern and the LFS patterns are common practice.

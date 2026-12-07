@@ -1,10 +1,10 @@
 ---
 name: unity-ui-from-reference
-description: "Builds a Unity uGUI screen that matches a reference mockup or screenshot pixel for pixel: Canvas Scaler reference resolution and match, anchors and pivots from measured positions, 9-slice sprites, TextMeshPro sizes, then screenshot comparison. Use when given a mockup, Figma export or screenshot to recreate, or when UI is misaligned, stretched or the wrong size. Not for notches (unity-safe-area)."
+description: "Builds a Unity uGUI screen that matches a reference mockup or screenshot pixel for pixel: Canvas Scaler reference resolution and match, anchors and pivots from measured positions, 9-slice sprites, TextMeshPro sizes, then screenshot comparison. Use when given a mockup, Figma export or screenshot to recreate, when UI is misaligned, stretched or the wrong size, or when adapting it for desktop mouse and gamepad. Not for notches (unity-safe-area)."
 license: MIT
 compatibility: Unity 6 (6000.0+) with uGUI and TextMeshPro; notes for 2022.3. UI Toolkit equivalents noted. Works from files alone; uses a Unity MCP server or the Unity CLI for screenshots when present.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   unity: "6000.0+"
 ---
 
@@ -26,6 +26,7 @@ Read the reference file for the step you are on, and name it in your response.
 - [Layout math](references/layout-math.md): turning mockup coordinates into anchors, pivots, `anchoredPosition` and `sizeDelta`, plus the element table format.
 - [Sprites and text](references/sprites-and-text.md): Pixels Per Unit, Set Native Size, 9-slice, `pixelsPerUnitMultiplier`, atlases, TextMeshPro sizes.
 - [Verification](references/verification.md): screenshot at the reference resolution, the overlay check, the aspect-ratio matrix.
+- [Desktop UI](references/desktop-ui.md): 1080p references, a UI scale option, 16:10 to 32:9, hover and tooltips, scrolling, keyboard and gamepad navigation.
 
 Unity docs for the version: [Designing UI for multiple resolutions](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/HOWTO-UIMultiResolution.html), [Canvas Scaler](https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/script-CanvasScaler.html).
 

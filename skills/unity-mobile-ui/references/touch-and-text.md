@@ -37,6 +37,7 @@ Players hold phones one-handed. Put the main call to action and frequent control
 - Don't carry meaning by colour alone. Add icons or labels for colour-blind players.
 - Offer a text-size option where the game is text-heavy. Apple asks apps to support up to 200% text size.
 - Offer toggles for screen shake, flashes and haptics (see `unity-game-feel`).
+- The full set of options (text scaling, subtitles, colour-blind palettes, OS font scale, screen readers) is in `unity-game-accessibility`.
 
 ## Localization
 

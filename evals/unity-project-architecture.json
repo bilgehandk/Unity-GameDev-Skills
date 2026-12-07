@@ -1,0 +1,57 @@
+{
+  "skill": "unity-project-architecture",
+  "should_trigger": [
+    "Set up a clean Unity project with a save system",
+    "What folder structure should my Unity project use?",
+    "Add assembly definitions to speed up compile times",
+    "Set up a boot scene and additive scene loading",
+    "Configure Git LFS and Smart Merge for Unity",
+    "Should I use Addressables or Resources?",
+    "Set up Build Profiles for Android and Steam",
+    "Unity projemi düzenle, klasör yapısı karışık",
+    "Add Input System actions to the project",
+    "Platforma özel kodu nasıl ayırırım, her yerde #if var"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Review my PlayerController for performance",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Add versioned saves with migrations and a checksum",
+      "route_to": "unity-casual-meta"
+    },
+    {
+      "prompt": "Let players rebind keys",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "The game starts too slowly on Android",
+      "route_to": "unity-mobile-launch"
+    },
+    {
+      "prompt": "Write a GDD",
+      "route_to": "game-design-doc"
+    },
+    {
+      "prompt": "Fix blurry pixel art",
+      "route_to": "unity-pixel-art"
+    },
+    {
+      "prompt": "Set up a Python virtualenv",
+      "route_to": null
+    },
+    {
+      "prompt": "Organize my photo folders",
+      "route_to": null
+    },
+    {
+      "prompt": "Configure a monorepo for a web app",
+      "route_to": null
+    },
+    {
+      "prompt": "Explain git rebase",
+      "route_to": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "skill": "unity-mobile-ui",
+  "should_trigger": [
+    "Buttons are hard to tap on phones",
+    "The shop screen lags when scrolling",
+    "The keyboard covers my input field",
+    "Handle the Android back button in menus",
+    "Make the UI work from 4:3 to 21:9",
+    "Too many canvas rebuilds in my HUD",
+    "Mobil UI'ım kasıyor, optimize et",
+    "Should I use UI Toolkit or uGUI for my mobile game?",
+    "Use runtime data binding for the HUD in UI Toolkit",
+    "Butonlara basmak zor, dokunma alanları küçük"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "UI hidden under the notch",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Build from this mockup",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Add colour-blind palettes",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "App download is too big",
+      "route_to": "unity-mobile-launch"
+    },
+    {
+      "prompt": "Add hover tooltips for PC",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Profile GPU bound scenes",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Improve my Android XML layouts",
+      "route_to": null
+    },
+    {
+      "prompt": "Make my website mobile friendly",
+      "route_to": null
+    },
+    {
+      "prompt": "SwiftUI list performance",
+      "route_to": null
+    },
+    {
+      "prompt": "Design a mobile app icon",
+      "route_to": null
+    }
+  ]
+}

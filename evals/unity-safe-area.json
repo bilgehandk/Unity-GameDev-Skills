@@ -1,0 +1,57 @@
+{
+  "skill": "unity-safe-area",
+  "should_trigger": [
+    "The pause button is hidden under the notch",
+    "UI overlaps the Dynamic Island",
+    "The home indicator covers my bottom buttons",
+    "Make the HUD respect Screen.safeArea",
+    "Android punch-hole camera hides my score",
+    "Set up safe area for UI Toolkit",
+    "Çentik yüzünden butonlar görünmüyor",
+    "Render outside safe area setting on Android",
+    "Test safe area in the Device Simulator",
+    "iPhone'da üst bar UI'ı kapatıyor"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Buttons are hard to tap",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Build this screen from the mockup",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Ultrawide monitor HUD is too spread out",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Increase text size for accessibility",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "Game starts slowly on iPhone",
+      "route_to": "unity-mobile-launch"
+    },
+    {
+      "prompt": "Fix GC spikes",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Safe area insets in a React Native app",
+      "route_to": null
+    },
+    {
+      "prompt": "CSS env(safe-area-inset-top) not working",
+      "route_to": null
+    },
+    {
+      "prompt": "Flutter SafeArea widget usage",
+      "route_to": null
+    },
+    {
+      "prompt": "Kotlin WindowInsets in Compose",
+      "route_to": null
+    }
+  ]
+}

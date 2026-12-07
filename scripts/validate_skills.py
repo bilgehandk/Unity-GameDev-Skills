@@ -3,10 +3,12 @@
 
 Checks: frontmatter parses; only spec keys; name matches folder and the spec's charset;
 description 1-450 chars (spec allows 1024; this repo keeps it shorter); body <= 500 lines and <= 8 KB; every relative markdown link resolves;
-reference files over 100 lines have a Contents section. Standard library only.
+reference files over 100 lines have a Contents section; every skill has evals/<name>.json with
+at least 10 should-trigger and 10 should-not-trigger prompts whose route_to names a real skill. Standard library only.
 
 Usage: python3 scripts/validate_skills.py [skills_dir]
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -17,6 +19,7 @@ LINK_RE = re.compile(r"\]\(([^)#\s]+)(#[^)\s]*)?\)")
 MAX_BODY_LINES = 500
 MAX_BODY_BYTES = 8192
 MAX_DESC_CHARS = 450
+MIN_EVAL_PROMPTS = 10
 
 
 def parse_frontmatter(text):
@@ -50,6 +53,41 @@ def check_links(md_path, text, problems):
             continue
         if not (md_path.parent / target).exists():
             problems.append(f"{md_path}: broken link -> {target}")
+
+
+def check_evals(evals_dir, names, problems):
+    seen = {}
+    for name in sorted(names):
+        path = evals_dir / f"{name}.json"
+        if not path.exists():
+            problems.append(f"{path}: missing (every skill needs trigger evals)")
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as e:
+            problems.append(f"{path}: invalid JSON: {e}")
+            continue
+        if data.get("skill") != name:
+            problems.append(f"{path}: 'skill' must be {name!r}")
+        pos, neg = data.get("should_trigger", []), data.get("should_not_trigger", [])
+        if len(pos) < MIN_EVAL_PROMPTS or len(neg) < MIN_EVAL_PROMPTS:
+            problems.append(f"{path}: needs >= {MIN_EVAL_PROMPTS} should_trigger and should_not_trigger prompts")
+        for p in pos:
+            if not isinstance(p, str) or not p.strip():
+                problems.append(f"{path}: empty should_trigger prompt")
+            elif p in seen:
+                problems.append(f"{path}: {p!r} also triggers {seen[p]}")
+            else:
+                seen[p] = name
+        for item in neg:
+            route = item.get("route_to") if isinstance(item, dict) else "?"
+            if not isinstance(item, dict) or not str(item.get("prompt", "")).strip():
+                problems.append(f"{path}: should_not_trigger items need a prompt")
+            elif route is not None and (route not in names or route == name):
+                problems.append(f"{path}: route_to {route!r} is not another skill")
+    for extra in sorted(p.stem for p in evals_dir.glob("*.json")):
+        if extra not in names:
+            problems.append(f"{evals_dir / extra}.json: no skill named {extra!r}")
 
 
 def main():
@@ -91,6 +129,9 @@ def main():
             check_links(ref, rtext, problems)
             if rtext.count("\n") > 100 and "## Contents" not in rtext:
                 problems.append(f"{ref}: over 100 lines without a '## Contents' section")
+    evals_dir = root.parent / "evals"
+    if evals_dir.is_dir():
+        check_evals(evals_dir, {p.name for p in root.iterdir() if p.is_dir()}, problems)
     if problems:
         print(f"{len(problems)} problem(s) in {count} skill(s):", file=sys.stderr)
         for p in problems:

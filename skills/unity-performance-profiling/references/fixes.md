@@ -41,11 +41,11 @@
 
 ## Thermal and battery
 
-Sustained performance matters more than peak performance. Target the 65% headroom budget, cap `Application.targetFrameRate`, and lower quality when the device warms up. The Adaptive Performance package (Android 12+ via ADPF) reports thermal warning levels (`ThermalMetrics.WarningLevel`). Its API details are unverified, so check them against the package docs.
+Sustained performance matters more than peak performance. Target the 65% headroom budget, cap `Application.targetFrameRate`, and lower quality when the device warms up. The Adaptive Performance package (Android 12+ via ADPF) reports thermal warning levels (`ThermalMetrics.WarningLevel`). Its API details are unverified, so check them against the package docs. The full thermal and battery workflow, with Android game mode and a soak test, is in `unity-mobile-launch`.
 
 ## Build size
 
-Read the Editor log's build report, or a build-report tool, for the largest assets. Then compress textures and audio, remove unused assets and Resources-folder content, set Managed Stripping Level to Medium or High (protect reflection targets with `link.xml` or `[Preserve]`), and split optional content into Addressables.
+Read the Editor log's build report, or a build-report tool, for the largest assets. Then compress textures and audio, remove unused assets and Resources-folder content, set Managed Stripping Level to Medium or High (protect reflection targets with `link.xml` or `[Preserve]`), and split optional content into Addressables. For mobile download size (AAB, ASTC, Play Asset Delivery), see `unity-mobile-launch`.
 
 ## Sources
 

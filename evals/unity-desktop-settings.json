@@ -1,0 +1,57 @@
+{
+  "skill": "unity-desktop-settings",
+  "should_trigger": [
+    "Add a graphics settings menu to my PC game",
+    "Resolution dropdown shows duplicates",
+    "Fullscreen toggle breaks on Windows",
+    "Add vsync and a frame rate cap option",
+    "Add quality presets with a Custom option",
+    "Add render scale with STP or FSR",
+    "PC oyunuma çözünürlük ve tam ekran ayarı ekle",
+    "Support ultrawide and multiple monitors",
+    "Steam Deck default settings for my game",
+    "Grafik ayarları kaydedilmiyor, her açılışta sıfırlanıyor"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Let players rebind keys",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "Add text size and subtitle options",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "Shader compilation stutter on PC",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Set targetFrameRate on mobile menus",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Set up Build Profiles for Steam",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Add a UI scale slider",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Change my Windows display resolution",
+      "route_to": null
+    },
+    {
+      "prompt": "Best graphics settings for Cyberpunk",
+      "route_to": null
+    },
+    {
+      "prompt": "Configure NVIDIA control panel",
+      "route_to": null
+    },
+    {
+      "prompt": "Unreal Engine scalability settings",
+      "route_to": null
+    }
+  ]
+}

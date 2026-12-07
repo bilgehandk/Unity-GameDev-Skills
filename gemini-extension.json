@@ -1,5 +1,5 @@
 {
   "name": "unity-gamedev",
-  "version": "1.0.1",
-  "description": "Unity 6 game development skills: clean C#, performance, uGUI from reference mockups, safe area, mobile UI, game design, game feel, profiling, architecture, pixel art."
+  "version": "1.1.0",
+  "description": "Unity 6 game development skills for mobile casual and desktop games: clean C#, performance, uGUI from mockups, safe area, mobile UI, accessibility, desktop settings, key rebinding, mobile launch, casual meta, game design, game feel, profiling, architecture, pixel art."
 }
