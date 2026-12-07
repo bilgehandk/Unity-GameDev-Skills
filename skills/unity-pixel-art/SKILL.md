@@ -4,7 +4,7 @@ description: "Sets up crisp pixel-art rendering in Unity URP: Pixel Perfect Came
 license: MIT
 compatibility: Unity 6 (6000.0+) URP 2D; Built-in uses the com.unity.2d.pixel-perfect package. Works from files alone.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   unity: "6000.0+"
 ---
 
@@ -15,6 +15,14 @@ metadata:
 - **Assets PPU** is the one Pixels Per Unit value every sprite and the camera share (16, 32 or 100 are typical). One art pixel = 1/PPU world units.
 - **Art resolution** is the game's virtual screen in art pixels (for example 320×180 or 640×360). It must divide cleanly into the target displays: 320×180 scales ×6 to 1920×1080.
 - In URP, use the Pixel Perfect Camera built into URP. The `com.unity.2d.pixel-perfect` package is for the Built-in pipeline only.
+
+## Full topic map
+
+This skill has no reference files: every step is below. Unity docs behind it:
+
+- [2D Pixel Perfect (URP): reference](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/ref.md), [prepare sprites](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/prep-sprites.md), [configure](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/configure.md)
+- [Cinemachine Pixel Perfect](https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachinePixelPerfect.html)
+- Frame rate or draw calls: the `unity-performance-profiling` skill. A UI built from a mockup: the `unity-ui-from-reference` skill.
 
 ## Procedure
 
@@ -36,8 +44,3 @@ At the reference resolution and at ×2, ×3, ×4 window sizes, sprites look shar
 ## Final report
 
 PPU, the art resolution, the crop frame, the grid snapping mode, the number of sprites reimported (and the Preset created), the Cinemachine changes, and any sprite whose PPU didn't match.
-
-## Sources
-
-- [2D Pixel Perfect (URP): reference](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/ref.md), [prepare sprites](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/prep-sprites.md), [configure](https://docs.unity.com/en-us/engine/6000.0/manual/unity2d/2d-urp/2d-pixelperfect/configure.md)
-- [Cinemachine Pixel Perfect](https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachinePixelPerfect.html)

@@ -1,10 +1,10 @@
 ---
 name: unity-project-architecture
-description: "Sets up or restructures a Unity project's foundation: folder layout and naming, assembly definitions, bootstrap and additive scene flow, ScriptableObject data and event channels, Input System actions, save/load to persistentDataPath, Addressables vs Resources, and Git with Smart Merge and LFS. Use when starting a Unity project, organizing a messy one, adding saves, scenes or input, or setting up version control. Not for C# code review (unity-clean-code)."
+description: "Sets up or restructures a Unity project's foundation: folder layout and naming, assembly definitions, bootstrap and additive scenes, ScriptableObject data and event channels, Input System actions, saves to persistentDataPath, Addressables vs Resources, and Git with Smart Merge and LFS. Use when starting or organizing a Unity project, adding saves, scenes or input, or setting up version control. Not for C# code review (unity-clean-code)."
 license: MIT
 compatibility: Unity 6 (6000.0+); 2022.3 compatible. Works from files alone; uses a Unity MCP server or the Unity CLI to create assets when present.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   unity: "6000.0+"
 ---
 

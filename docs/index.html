@@ -227,7 +227,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <p class="sub" data-i18n="why.sub">AI-written Unity code usually compiles. It also tends to subscribe to events and never unsubscribe, call GetComponent every frame, allocate garbage in Update, put buttons under the Dynamic Island and stretch a 16:9 mockup across a 21:9 phone. These skills turn those habits into checks.</p>
       <div class="why sheet">
         <div><h3 data-i18n="why.1t">Sourced, not guessed</h3><p data-i18n="why.1">Every rule links to the Unity 6 manual, Apple HIG or Android docs. Anything unverified is marked as such.</p></div>
-        <div><h3 data-i18n="why.2t">Light on context</h3><p data-i18n="why.2">About 900 tokens always loaded for all ten skills. Detail loads only for the step that needs it.</p></div>
+        <div><h3 data-i18n="why.2t">Light on context</h3><p data-i18n="why.2">About 1,000 tokens always loaded for all ten skills. Detail loads only for the step that needs it.</p></div>
         <div><h3 data-i18n="why.3t">One source, every agent</h3><p data-i18n="why.3">Plain SKILL.md folders in the open Agent Skills format. No per-agent copies to drift apart.</p></div>
         <div><h3 data-i18n="why.4t">Ends with a check</h3><p data-i18n="why.4">Each skill finishes with a verification step and a report format, so you get numbers and file:line findings.</p></div>
       </div>
@@ -268,9 +268,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <h2 data-i18n="tok.title">How it stays cheap</h2>
       <p class="sub" data-i18n="tok.sub">Skills load in layers. Your agent pays for a layer only when the task reaches it.</p>
       <ol class="tiers">
-        <li><div><strong data-i18n="tok.1">Always loaded</strong><small data-i18n="tok.1s">Name and description of each skill</small></div><div class="meter"><b style="width:18%"></b></div><div class="num">≈ 900 <span data-i18n="tok.u">tokens</span></div></li>
+        <li><div><strong data-i18n="tok.1">Always loaded</strong><small data-i18n="tok.1s">Name and description of each skill</small></div><div class="meter"><b style="width:18%"></b></div><div class="num">≈ 1,000 <span data-i18n="tok.u">tokens</span></div></li>
         <li><div><strong data-i18n="tok.2">When a skill fires</strong><small data-i18n="tok.2s">Its SKILL.md, capped at 8 KB</small></div><div class="meter"><b style="width:38%"></b></div><div class="num">500–1,900</div></li>
-        <li><div><strong data-i18n="tok.3">When a step needs it</strong><small data-i18n="tok.3s">One reference file</small></div><div class="meter"><b style="width:26%"></b></div><div class="num">600–1,300</div></li>
+        <li><div><strong data-i18n="tok.3">When a step needs it</strong><small data-i18n="tok.3s">One reference file</small></div><div class="meter"><b style="width:26%"></b></div><div class="num">350–2,300</div></li>
         <li><div><strong data-i18n="tok.4">Never read</strong><small data-i18n="tok.4s">Scripts are run or copied</small></div><div class="meter"><b style="width:0"></b></div><div class="num">0</div></li>
       </ol>
     </div>
@@ -278,7 +278,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
   <section>
     <div class="wrap">
-      <h2 data-i18n="anat.title">Every skill has the same shape</h2>
+      <h2 data-i18n="anat.title">Every task skill has the same shape</h2>
       <p class="sub" data-i18n="anat.sub">A predictable path means predictable results, whichever model runs it.</p>
       <ol class="flow sheet">
         <li><span class="k">1</span><h3>Important</h3><p data-i18n="anat.1">The rules that hold for the whole task.</p></li>
@@ -317,7 +317,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <details><summary data-i18n="faq.1q">Do I need the Unity Editor open or an MCP server?</summary><p data-i18n="faq.1a">No. Every skill works by reading and editing project files. If a Unity MCP server or the Unity CLI is connected, the skills use it to read the Console, take screenshots and inspect scenes.</p></details>
       <details><summary data-i18n="faq.2q">Which Unity versions are supported?</summary><p data-i18n="faq.2a">Unity 6 (6000.0 and later) is the target. Where an API changed, there are notes for 2022.3. Skills read ProjectSettings/ProjectVersion.txt and use the APIs of your version.</p></details>
       <details><summary data-i18n="faq.3q">Will it rewrite my project?</summary><p data-i18n="faq.3a">Review skills report findings first and change code only when you ask. When a fix renames a serialized field, it adds FormerlySerializedAs so Inspector values survive.</p></details>
-      <details><summary data-i18n="faq.4q">How is this different from Unity's official skills?</summary><p data-i18n="faq.4a">Unity's skills drive the Editor through the Unity CLI and focus on Unity services. These work from files in any agent, and cover areas those don't: building UI from mockups, the safe area, mobile UI, design docs, game feel and clean-code review. You can install both.</p></details>
+      <details><summary data-i18n="faq.4q">Which render pipeline and UI framework do the skills assume?</summary><p data-i18n="faq.4a">They follow what your project already uses. Rendering advice is URP-first with notes for Built-in. UI skills build uGUI and give UI Toolkit equivalents where they differ.</p></details>
       <details><summary data-i18n="faq.5q">Can I contribute a skill?</summary><p data-i18n="faq.5a">Yes. Read AGENTS.md in the repo: spec-only frontmatter, a short description with triggers, a body under 8 KB, a source for every rule, and the validator must pass.</p></details>
       <a class="btn" href="https://github.com/bilgehandk/Unity-GameDev-Skills" data-i18n="cta.gh">Star it on GitHub</a><a class="btn alt" href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills" data-i18n="cta.read">Read the skills</a>
     </div>
@@ -357,7 +357,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     "why.title":"Ajanların buna neden ihtiyacı var",
     "why.sub":"Yapay zekânın yazdığı Unity kodu genelde derlenir. Ama event'e abone olup çıkmaz, her karede GetComponent çağırır, Update'te çöp üretir, butonları Dynamic Island'ın altına koyar ve 16:9 mockup'ı 21:9 telefonda gerer. Bu skill'ler bu alışkanlıkları kontrole çevirir.",
     "why.1t":"Tahmin değil, kaynak","why.1":"Her kural Unity 6 kılavuzuna, Apple HIG'e ya da Android dokümanına bağlanır. Doğrulanmamış olan açıkça belirtilir.",
-    "why.2t":"Context'e hafif","why.2":"On skill için sürekli yüklenen kısım yaklaşık 900 token. Ayrıntı sadece ihtiyaç duyan adımda yüklenir.",
+    "why.2t":"Context'e hafif","why.2":"On skill için sürekli yüklenen kısım yaklaşık 1.000 token. Ayrıntı sadece ihtiyaç duyan adımda yüklenir.",
     "why.3t":"Tek kaynak, her ajan","why.3":"Açık Agent Skills formatında düz SKILL.md klasörleri. Birbirinden kopacak ajan başına kopyalar yok.",
     "why.4t":"Kontrolle biter","why.4":"Her skill bir doğrulama adımı ve rapor formatıyla biter. Sonuçta sayılar ve dosya:satır bulguları alırsın.",
     "skills.title":"Skill'ler","skills.sub":"Ajanın ne dediğine bakıp doğru skill'i seçer. Adlarını söylemen gerekmez.",
@@ -374,14 +374,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     "s.perf":"Kare bütçesi, cihazda Profiler, CPU mu GPU mu darboğaz, Frame Debugger, GPU Resident Drawer, dokular, ısınma.","s.perf.q":"Pixel 6'da 40 FPS'e düşüyor ve ısınıyor.",
     "tok.title":"Nasıl ucuz kalıyor","tok.sub":"Skill'ler katman katman yüklenir. Ajanın bir katmanın bedelini sadece görev o katmana ulaşınca öder.",
     "tok.1":"Her zaman yüklü","tok.1s":"Her skill'in adı ve açıklaması","tok.2":"Skill tetiklenince","tok.2s":"SKILL.md dosyası, en fazla 8 KB","tok.3":"Bir adım ihtiyaç duyunca","tok.3s":"Tek bir referans dosyası","tok.4":"Hiç okunmaz","tok.4s":"Script'ler çalıştırılır ya da kopyalanır","tok.u":"token",
-    "anat.title":"Her skill aynı yapıda","anat.sub":"Tahmin edilebilir bir yol, hangi model çalıştırırsa çalıştırsın tahmin edilebilir sonuç verir.",
+    "anat.title":"Her görev skill'i aynı yapıda","anat.sub":"Tahmin edilebilir bir yol, hangi model çalıştırırsa çalıştırsın tahmin edilebilir sonuç verir.",
     "anat.1":"Görevin tamamı için geçerli kurallar.","anat.2":"Hangi adımda hangi referans dosyasının okunacağı.","anat.3":"Her biri net bir bitiş koşuluna sahip adımlar.","anat.4":"Kontroller: sıfır Console hatası, ekran görüntüsü, sayılar.","anat.5":"Saniyeler içinde okunabilen sabit bir format.",
     "ag.title":"Ajanınla çalışır","ag.sub":"Aynı skills klasörü, her aracın beklediği şekilde kurulur.","ag.h1":"Ajan","ag.h2":"Kurulum","ag.h3":"Skill'leri okuduğu yer","ag.native":"Her ajanın kendi klasörü",
     "faq.title":"Sorular",
     "faq.1q":"Unity Editor'ün açık olması ya da bir MCP sunucusu gerekir mi?","faq.1a":"Hayır. Her skill proje dosyalarını okuyup düzenleyerek çalışır. Unity MCP sunucusu ya da Unity CLI bağlıysa Console'u okumak, ekran görüntüsü almak ve sahneleri incelemek için onları kullanır.",
     "faq.2q":"Hangi Unity sürümleri destekleniyor?","faq.2a":"Hedef Unity 6 (6000.0 ve sonrası). API'nin değiştiği yerlerde 2022.3 için notlar var. Skill'ler ProjectSettings/ProjectVersion.txt dosyasını okuyup senin sürümünün API'lerini kullanır.",
     "faq.3q":"Projemi baştan mı yazar?","faq.3a":"İnceleme yapan skill'ler önce bulguları raporlar, kodu sadece sen istersen değiştirir. Bir düzeltme serialize edilmiş bir alanın adını değiştirirse, Inspector değerleri kaybolmasın diye FormerlySerializedAs ekler.",
-    "faq.4q":"Unity'nin resmi skill'lerinden farkı ne?","faq.4a":"Unity'nin skill'leri Editor'ü Unity CLI üzerinden yönetir ve Unity servislerine odaklanır. Bunlar her ajanda dosyalarla çalışır ve onların kapsamadığı alanları ele alır: mockup'tan UI, safe area, mobil UI, tasarım dokümanı, oyun hissi ve temiz kod incelemesi. İkisini birlikte kurabilirsin.",
+    "faq.4q":"Skill'ler hangi render pipeline'ı ve UI framework'ünü varsayar?","faq.4a":"Projende ne kullanılıyorsa onu takip eder. Render tavsiyeleri önce URP içindir, Built-in için notlar vardır. UI skill'leri uGUI ile kurar, farklı olduğu yerlerde UI Toolkit karşılıklarını verir.",
     "faq.5q":"Skill ekleyebilir miyim?","faq.5a":"Evet. Repodaki AGENTS.md dosyasını oku: sadece spec frontmatter'ı, tetikleyici kelimeler içeren kısa bir açıklama, 8 KB altında bir gövde, her kural için bir kaynak. Doğrulama script'i de geçmeli.",
     "cta.gh":"GitHub'da yıldızla","cta.read":"Skill'leri oku",
     "foot.1":"MIT lisanslı. Unity, Unity Technologies'in ticari markasıdır. Unity Technologies ile bağlantılı değildir."

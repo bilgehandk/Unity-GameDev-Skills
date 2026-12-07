@@ -2,7 +2,7 @@
   "name": "unity-gamedev-skills",
   "owner": { "name": "bilgehandk" },
   "metadata": {
-    "description": "Unity game development agent skills: clean C#, performance, uGUI from reference mockups, safe area, mobile UI, game design, game feel, architecture."
+    "description": "Unity game development agent skills: clean C#, performance, uGUI from reference mockups, safe area, mobile UI, game design, game feel, profiling, architecture, pixel art."
   },
   "plugins": [
     {
@@ -10,7 +10,7 @@
       "source": "./",
       "description": "Unity 6 game development skills for AI coding agents.",
       "license": "MIT",
-      "keywords": ["unity", "unity6", "gamedev", "ugui", "safe-area", "mobile", "csharp", "performance", "game-design"]
+      "keywords": ["unity", "unity6", "gamedev", "ugui", "safe-area", "mobile", "csharp", "performance", "game-design", "game-feel", "pixel-art"]
     }
   ]
 }

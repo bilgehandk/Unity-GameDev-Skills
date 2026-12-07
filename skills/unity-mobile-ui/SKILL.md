@@ -1,10 +1,10 @@
 ---
 name: unity-mobile-ui
-description: "Makes Unity UI work well on phones and tablets: touch target sizes, thumb reach, aspect ratios from 4:3 to 21:9, orientation, on-screen keyboard, Android back button, readable text and contrast, frame rate, and uGUI performance (canvas rebuilds, raycast targets, masks, pooled scroll lists). Use when building or reviewing mobile game UI, or when UI is laggy, hard to tap or breaks on some devices. Not for notches (unity-safe-area) or mockups (unity-ui-from-reference)."
+description: "Makes Unity UI work well on phones and tablets: touch target sizes, thumb reach, aspect ratios from 4:3 to 21:9, orientation, keyboard, Android back button, readable text and contrast, frame rate, and uGUI performance (canvas rebuilds, raycast targets, masks, pooled lists). Use when building or reviewing mobile UI, or when UI lags, is hard to tap or breaks on some devices. Not for notches (unity-safe-area) or mockups (unity-ui-from-reference)."
 license: MIT
 compatibility: Unity 6 (6000.0+) with uGUI; UI Toolkit notes; 2022.3 compatible. Works from files alone.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   unity: "6000.0+"
 ---
 

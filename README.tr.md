@@ -27,7 +27,7 @@ npx skills add bilgehandk/Unity-GameDev-Skills
 Yapay zekâ ajanlarının yazdığı Unity kodu derlenir. Ama event'lerden çıkmaz, `Update` içinde `GetComponent` çağırır, her karede bellek ayırır, çentiği görmezden gelir ve mockup'ı 21:9 telefonda gerer. Bu skill'ler ajana kıdemli bir Unity mühendisinin uyguladığı kuralları verir. Her kural resmi Unity 6 dokümanıyla doğrulandı ve kaynağına link verildi. Her skill, sonucu raporlamadan önce ajanın çalıştırdığı bir kontrolle biter.
 
 - **Unity'ye özel:** `Screen.safeArea` fitter'ları, Canvas Scaler match değerleri, Cinemachine 3 impulse, `Awaitable` iptali, GPU Resident Drawer.
-- **Context dostu:** on skill için sürekli yüklenen kısım yaklaşık 900 token. Skill'in gövdesi sadece o skill tetiklenince, ayrıntı dosyaları sadece ilgili adımda yüklenir.
+- **Context dostu:** on skill için sürekli yüklenen kısım yaklaşık 1.000 token. Skill'in gövdesi sadece o skill tetiklenince, ayrıntı dosyaları sadece ilgili adımda yüklenir.
 - **Her ajanda çalışır:** açık [Agent Skills](https://agentskills.io) formatında tek bir `skills/` klasörü var. Ajan başına ayrı kopya tutulmaz.
 - **Editor şart değil:** skill'ler sadece dosyalarla çalışır. Unity MCP sunucusu ya da Unity CLI bağlıysa onları kullanır.
 
@@ -85,21 +85,21 @@ gemini extensions install https://github.com/bilgehandk/Unity-GameDev-Skills
 | [`unity-performance-profiling`](skills/unity-performance-profiling/SKILL.md) | "FPS düşük", "takılıyor", "telefon ısınıyor", "build çok büyük" |
 | [`unity-pixel-art`](skills/unity-pixel-art/SKILL.md) | "Pixel art bulanık", "sprite'lar titriyor", "Pixel Perfect Camera ayarı" |
 
-Her skill aynı yapıdadır: **Important** → **Full topic map** → **Procedure** → **Final step** → **Final report**. İnceleme yapan skill'ler önce raporlar, kodu sadece sen istersen değiştirir.
+Router (`unity-gamedev`) dışındaki her skill aynı yapıdadır: **Important** → **Full topic map** → **Procedure** → **Final step** → **Final report**. İnceleme yapan skill'ler önce raporlar, kodu sadece sen istersen değiştirir.
 
 ## Token tasarrufu
 
 ```
-Her zaman yüklü   her skill'in adı + açıklaması              10 skill için ≈ 900 token
+Her zaman yüklü   her skill'in adı + açıklaması              10 skill için ≈ 1.000 token
 Tetiklenince      o skill'in SKILL.md gövdesi (≤ 8 KB)        ≈ 500–1.900 token
-Gerektiğinde      o adım için tek bir referans dosyası        ≈ 600–1.300 token
+Gerektiğinde      o adım için tek bir referans dosyası        ≈ 350–2.300 token
 Hiç okunmaz       scripts/ (çalıştırılır ya da kopyalanır)    0 token
 ```
 
 - Yönlendirici skill bir iki skill yükler, hepsini asla.
 - Açıklamalar "Not for … (diğer-skill)" ile biter, böylece ajan doğru skill'i ilk seferde seçer.
 - `unity-clean-code` içindeki `scan.sh` kural başına sayı yazar. Büyük bir projede her eşleşme yerine birkaç satır harcanır.
-- CI, 8 KB ya da 500 satırı aşan `SKILL.md` gövdelerini ve 1.024 karakteri aşan açıklamaları reddeder.
+- CI, 8 KB ya da 500 satırı aşan `SKILL.md` gövdelerini ve 450 karakteri aşan açıklamaları reddeder.
 
 ## Örnekler
 

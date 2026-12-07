@@ -27,7 +27,7 @@ npx skills add bilgehandk/Unity-GameDev-Skills
 AI agents write Unity code that compiles but leaks events, calls `GetComponent` in `Update`, allocates every frame, ignores the notch, and stretches a mockup across a 21:9 phone. These skills give the agent the rules a senior Unity engineer applies. Each rule is checked against the official Unity 6 documentation and linked to it, and each skill ends with a check the agent runs before it reports back.
 
 - **Unity-specific, not generic.** `Screen.safeArea` fitters, Canvas Scaler match values, Cinemachine 3 impulse, `Awaitable` cancellation, GPU Resident Drawer.
-- **Cheap on context.** About 900 tokens are always loaded for all ten skills. Bodies load only when a skill fires, and detail files only when a step needs them.
+- **Cheap on context.** About 1,000 tokens are always loaded for all ten skills. Bodies load only when a skill fires, and detail files only when a step needs them.
 - **Works everywhere.** One `skills/` folder in the open [Agent Skills](https://agentskills.io) format, with no per-agent copies.
 - **Runs without the Editor.** Skills work from files alone, and use a Unity MCP server or the Unity CLI when one is connected.
 
@@ -85,21 +85,21 @@ Copy the folders from `skills/` into the folder your agent reads:
 | [`unity-performance-profiling`](skills/unity-performance-profiling/SKILL.md) | "Low FPS", "stutters", "phone gets hot", "too many draw calls", "build is too big" |
 | [`unity-pixel-art`](skills/unity-pixel-art/SKILL.md) | "Pixel art is blurry", "sprites jitter", "Pixel Perfect Camera setup" |
 
-Every skill follows the same shape: **Important** rules → **Full topic map** (which reference to read) → **Procedure** → **Final step** (checks) → **Final report** (format). Review skills report first and change code only when you ask.
+Every task skill (all but the `unity-gamedev` router) follows the same shape: **Important** rules → **Full topic map** (which reference to read) → **Procedure** → **Final step** (checks) → **Final report** (format). Review skills report first and change code only when you ask.
 
 ## How it saves tokens
 
 ```
-Always loaded   name + description of each skill          ≈ 900 tokens for all 10
+Always loaded   name + description of each skill          ≈ 1,000 tokens for all 10
 On trigger      that skill's SKILL.md body (≤ 8 KB)        ≈ 500–1,900 tokens
-On demand       one reference file for the current step   ≈ 600–1,300 tokens
+On demand       one reference file for the current step   ≈ 350–2,300 tokens
 Never read      scripts/ (run or copied, not read)         0 tokens
 ```
 
 - The router loads one or two skills, never all of them.
 - Descriptions end with "Not for … (other-skill)", so the agent picks the right one first time.
 - `unity-clean-code` ships `scan.sh`, which prints a per-rule count, so a large project costs a few lines instead of every match.
-- CI rejects any `SKILL.md` body over 8 KB or 500 lines, and any description over 1,024 characters.
+- CI rejects any `SKILL.md` body over 8 KB or 500 lines, and any description over 450 characters.
 
 ## Examples
 
