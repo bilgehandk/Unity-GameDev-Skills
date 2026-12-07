@@ -1,0 +1,57 @@
+{
+  "skill": "unity-casual-meta",
+  "should_trigger": [
+    "Add a daily reward calendar to my casual game",
+    "Version my save file and migrate old saves",
+    "Make an onboarding tutorial for the first session",
+    "Energy timers break when players change the clock",
+    "Tune reward values remotely with offline defaults",
+    "Merge cloud and local saves",
+    "Günlük ödül sistemi ekle",
+    "Add local notifications when energy is full",
+    "Track tutorial funnel steps",
+    "Kayıt dosyasına sürüm ve şifreleme ekle"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Basic JSON save and load",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Design the economy and core loop",
+      "route_to": "game-design-doc"
+    },
+    {
+      "prompt": "Game starts slowly because of SDKs",
+      "route_to": "unity-mobile-launch"
+    },
+    {
+      "prompt": "Add rewarded ads",
+      "route_to": null
+    },
+    {
+      "prompt": "Set up a backend for leaderboards",
+      "route_to": null
+    },
+    {
+      "prompt": "Make the reward popup feel juicy",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Build a loyalty program for my shop",
+      "route_to": null
+    },
+    {
+      "prompt": "Write a cron job for daily emails",
+      "route_to": null
+    },
+    {
+      "prompt": "Design a habit tracker app",
+      "route_to": null
+    },
+    {
+      "prompt": "Explain JWT authentication",
+      "route_to": null
+    }
+  ]
+}

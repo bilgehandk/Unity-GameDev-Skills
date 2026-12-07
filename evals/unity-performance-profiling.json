@@ -1,0 +1,57 @@
+{
+  "skill": "unity-performance-profiling",
+  "should_trigger": [
+    "The game drops to 40 fps on my Pixel 6",
+    "Find out if I'm CPU or GPU bound",
+    "Too many draw calls in my scene",
+    "Shader compilation stutter on PC",
+    "Memory keeps growing during play",
+    "Profile the game on device",
+    "Oyun düşük FPS'te çalışıyor",
+    "Set frame budgets for 60 fps",
+    "Should I enable the GPU Resident Drawer?",
+    "PC'de minimum sistem gereksinimlerini belirle ve profille"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Write a new enemy script",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Game takes long to start on Android",
+      "route_to": "unity-mobile-launch"
+    },
+    {
+      "prompt": "Add graphics quality presets",
+      "route_to": "unity-desktop-settings"
+    },
+    {
+      "prompt": "UI canvas rebuild optimization on phones",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Add juice",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Set up assemblies",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Profile my Node.js server",
+      "route_to": null
+    },
+    {
+      "prompt": "Speed up my SQL query",
+      "route_to": null
+    },
+    {
+      "prompt": "My laptop is slow",
+      "route_to": null
+    },
+    {
+      "prompt": "Optimize Unreal Engine Nanite",
+      "route_to": null
+    }
+  ]
+}

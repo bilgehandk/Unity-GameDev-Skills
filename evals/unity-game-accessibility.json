@@ -1,0 +1,57 @@
+{
+  "skill": "unity-game-accessibility",
+  "should_trigger": [
+    "Add accessibility options to my Unity game",
+    "Add subtitles and captions with speaker names",
+    "Support colour-blind players",
+    "Let players scale text to 200%",
+    "Review my game for accessibility issues",
+    "Add a reduce motion and no flashes option",
+    "Oyuna erişilebilirlik ayarları ekle",
+    "Make hold-to-sprint a toggle option",
+    "Support TalkBack and VoiceOver in my menus",
+    "Altyazı ve yazı boyutu ayarı ekle"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Buttons are too small to tap",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Add a key rebinding screen",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "Add screen shake to hits",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "UI under the notch",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Add resolution and vsync options",
+      "route_to": "unity-desktop-settings"
+    },
+    {
+      "prompt": "Write a one-page GDD",
+      "route_to": "game-design-doc"
+    },
+    {
+      "prompt": "Make my website WCAG compliant",
+      "route_to": null
+    },
+    {
+      "prompt": "Add ARIA labels to my React app",
+      "route_to": null
+    },
+    {
+      "prompt": "Translate my game to Spanish",
+      "route_to": null
+    },
+    {
+      "prompt": "Write alt text for these images",
+      "route_to": null
+    }
+  ]
+}

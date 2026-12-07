@@ -1,0 +1,57 @@
+{
+  "skill": "unity-game-feel",
+  "should_trigger": [
+    "Combat feels flat, add some juice",
+    "Add hit stop when enemies get hit",
+    "Add Cinemachine impulse screen shake",
+    "The jump feels floaty",
+    "Add coyote time and jump buffering",
+    "Add squash and stretch to the character",
+    "Vuruşlar yavan hissettiriyor",
+    "Vary the pitch of hit sounds",
+    "Add haptics to button presses",
+    "Oyuna juice ekle"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Low FPS on device",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Add a reduce motion option and colour-blind mode",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "Write a GDD",
+      "route_to": "game-design-doc"
+    },
+    {
+      "prompt": "Build a menu from a mockup",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Rebind jump to space",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "Review scripts for leaks",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Make my website animations smoother",
+      "route_to": null
+    },
+    {
+      "prompt": "Write a juice recipe",
+      "route_to": null
+    },
+    {
+      "prompt": "Animate a PowerPoint",
+      "route_to": null
+    },
+    {
+      "prompt": "Edit a game trailer",
+      "route_to": null
+    }
+  ]
+}

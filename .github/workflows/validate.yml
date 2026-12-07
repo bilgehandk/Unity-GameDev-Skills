@@ -19,5 +19,7 @@ jobs:
           python3 -m json.tool .claude-plugin/marketplace.json > /dev/null
           python3 -m json.tool .claude-plugin/plugin.json > /dev/null
           python3 -m json.tool gemini-extension.json > /dev/null
+      - name: Check link checker syntax
+        run: python3 -m py_compile scripts/check_links.py
       - name: Check scan.sh syntax
         run: sh -n skills/unity-clean-code/scripts/scan.sh

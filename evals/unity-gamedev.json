@@ -1,0 +1,57 @@
+{
+  "skill": "unity-gamedev",
+  "should_trigger": [
+    "Make me a Unity game, where do I start?",
+    "I want to build a small mobile game in Unity, what's the plan?",
+    "Plan a Unity desktop game for Steam from scratch",
+    "Which Unity skills should I use for a new puzzle game?",
+    "Help me build a Unity prototype this weekend",
+    "I'm new to Unity and want to make a casual game, guide me",
+    "Unity'de bir oyun yapmak istiyorum, nereden başlamalıyım?",
+    "Set up the whole workflow for a new Unity game project",
+    "What order should I tackle design, code and UI for my Unity game?",
+    "Bana Unity ile masaüstü bir oyun planı çıkar"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "My buttons are under the notch",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Review Assets/Scripts/Player for leaks",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "The game drops to 40 fps on my phone",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Write a GDD for my roguelike idea",
+      "route_to": "game-design-doc"
+    },
+    {
+      "prompt": "Add a key rebinding menu",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "Add hit stop and screen shake",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Set up the Pixel Perfect Camera",
+      "route_to": "unity-pixel-art"
+    },
+    {
+      "prompt": "How do I center a div in CSS?",
+      "route_to": null
+    },
+    {
+      "prompt": "Make a Godot platformer",
+      "route_to": null
+    },
+    {
+      "prompt": "Explain C# generics",
+      "route_to": null
+    }
+  ]
+}

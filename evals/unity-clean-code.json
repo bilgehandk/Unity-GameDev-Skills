@@ -1,0 +1,57 @@
+{
+  "skill": "unity-clean-code",
+  "should_trigger": [
+    "Write a player controller MonoBehaviour",
+    "Review the scripts in Assets/Scripts/Enemy",
+    "Why is this event subscription leaking?",
+    "I get GC spikes from my gameplay code",
+    "Refactor this 900-line Player class",
+    "Is calling GetComponent in Update bad?",
+    "Add object pooling for bullets",
+    "Bu MonoBehaviour'u temiz koda çevir",
+    "Make my ScriptableObject event channels correct",
+    "C# script'lerimi performans için incele"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Profile why the build is slow on my Pixel 6",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Build a settings menu with resolution and vsync",
+      "route_to": "unity-desktop-settings"
+    },
+    {
+      "prompt": "Set up the folder layout",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Add screen shake",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Implement a daily reward calendar",
+      "route_to": "unity-casual-meta"
+    },
+    {
+      "prompt": "Make the UI fit the notch",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Review my React component",
+      "route_to": null
+    },
+    {
+      "prompt": "Write a LINQ tutorial for ASP.NET",
+      "route_to": null
+    },
+    {
+      "prompt": "Fix this Java NullPointerException",
+      "route_to": null
+    },
+    {
+      "prompt": "Explain SOLID in general software terms",
+      "route_to": null
+    }
+  ]
+}

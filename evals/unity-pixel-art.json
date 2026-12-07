@@ -1,0 +1,57 @@
+{
+  "skill": "unity-pixel-art",
+  "should_trigger": [
+    "My pixel art is blurry",
+    "Sprites jitter when the camera moves",
+    "Set up the Pixel Perfect Camera in URP",
+    "Import settings for pixel art sprites",
+    "Seams between tiles at some resolutions",
+    "Cinemachine with pixel perfect",
+    "Pixel art bulanık görünüyor",
+    "Choose PPU and art resolution for my retro game",
+    "Rotated sprites look smooth, I want them pixelated",
+    "Retro oyun için kamera ayarı"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Build UI from a mockup",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Low FPS in my 2D game",
+      "route_to": "unity-performance-profiling"
+    },
+    {
+      "prompt": "Draw pixel art for me",
+      "route_to": null
+    },
+    {
+      "prompt": "Make an HD 2D lighting setup",
+      "route_to": null
+    },
+    {
+      "prompt": "Add screen shake to my platformer",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Set up project folders",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Export sprites from Aseprite",
+      "route_to": null
+    },
+    {
+      "prompt": "CSS image-rendering pixelated",
+      "route_to": null
+    },
+    {
+      "prompt": "Pixel art in Godot",
+      "route_to": null
+    },
+    {
+      "prompt": "Upscale an old photo",
+      "route_to": null
+    }
+  ]
+}

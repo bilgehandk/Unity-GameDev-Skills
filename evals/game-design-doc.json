@@ -1,0 +1,57 @@
+{
+  "skill": "game-design-doc",
+  "should_trigger": [
+    "I have an idea for a roguelike, help me scope it",
+    "Write a one-page game design document for my puzzle game",
+    "What should the core loop of my idle game be?",
+    "My project keeps growing, help me cut scope",
+    "Plan the vertical slice and milestones for my game",
+    "Define win and lose conditions for my tower defense",
+    "Bir oyun fikrim var, GDD yazar mısın?",
+    "Prioritize these features with MoSCoW for my game",
+    "Design the economy sources and sinks for my mobile game",
+    "Oyunumun core loop'unu ve kapsamını belirle"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Set up the folder structure for my Unity project",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Add daily rewards to my casual game",
+      "route_to": "unity-casual-meta"
+    },
+    {
+      "prompt": "Write the onboarding tutorial flow in code",
+      "route_to": "unity-casual-meta"
+    },
+    {
+      "prompt": "Make combat feel punchier",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "My scripts allocate garbage every frame",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Build the menu from this mockup",
+      "route_to": "unity-ui-from-reference"
+    },
+    {
+      "prompt": "Write a business plan for my studio",
+      "route_to": null
+    },
+    {
+      "prompt": "Summarize this movie plot",
+      "route_to": null
+    },
+    {
+      "prompt": "Which game engine should I learn?",
+      "route_to": null
+    },
+    {
+      "prompt": "Create a marketing trailer script",
+      "route_to": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "skill": "unity-input-rebinding",
+  "should_trigger": [
+    "Let players rebind keys in my Unity game",
+    "Build a controls menu with the Input System",
+    "Rebinding WASD only changes one key",
+    "Save and load binding overrides",
+    "Detect key conflicts when rebinding",
+    "Button prompts show keyboard while using a gamepad",
+    "Tuş atama menüsü yap",
+    "Make menus work with gamepad only on Steam Deck",
+    "Show PlayStation glyphs for DualSense",
+    "Kontrolleri değiştirince kayıt olmuyor"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "Set up Input System actions for the first time",
+      "route_to": "unity-project-architecture"
+    },
+    {
+      "prompt": "Add hold-to-toggle and sensitivity options",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "Add coyote time and jump buffering",
+      "route_to": "unity-game-feel"
+    },
+    {
+      "prompt": "Add resolution settings",
+      "route_to": "unity-desktop-settings"
+    },
+    {
+      "prompt": "Touch buttons are hard to hit",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Review my input script for GC",
+      "route_to": "unity-clean-code"
+    },
+    {
+      "prompt": "Remap keys on my Mac keyboard",
+      "route_to": null
+    },
+    {
+      "prompt": "AutoHotkey script for remapping",
+      "route_to": null
+    },
+    {
+      "prompt": "Unreal Enhanced Input remapping",
+      "route_to": null
+    },
+    {
+      "prompt": "Configure Steam Input for a game I play",
+      "route_to": null
+    }
+  ]
+}

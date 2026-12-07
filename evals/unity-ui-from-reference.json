@@ -1,0 +1,57 @@
+{
+  "skill": "unity-ui-from-reference",
+  "should_trigger": [
+    "Build this menu from menu.png (1080x1920)",
+    "Recreate this Figma screen in uGUI",
+    "My UI is stretched on wide screens",
+    "What Canvas Scaler settings should I use?",
+    "The anchors are wrong and buttons drift",
+    "Set up 9-slice sprites for these panels",
+    "Bu mockup'ı Unity UI olarak kur",
+    "Add a UI scale option for big monitors",
+    "Make the menus work with mouse hover and gamepad navigation",
+    "UI 21:9 ekranda bozuluyor"
+  ],
+  "should_not_trigger": [
+    {
+      "prompt": "The pause button is under the notch",
+      "route_to": "unity-safe-area"
+    },
+    {
+      "prompt": "Buttons are too small to tap",
+      "route_to": "unity-mobile-ui"
+    },
+    {
+      "prompt": "Add resolution and fullscreen options",
+      "route_to": "unity-desktop-settings"
+    },
+    {
+      "prompt": "Add subtitles and text scaling",
+      "route_to": "unity-game-accessibility"
+    },
+    {
+      "prompt": "Show the right gamepad button prompts",
+      "route_to": "unity-input-rebinding"
+    },
+    {
+      "prompt": "Pixel art is blurry",
+      "route_to": "unity-pixel-art"
+    },
+    {
+      "prompt": "Convert this Figma to HTML and CSS",
+      "route_to": null
+    },
+    {
+      "prompt": "Design a logo",
+      "route_to": null
+    },
+    {
+      "prompt": "Build a SwiftUI screen",
+      "route_to": null
+    },
+    {
+      "prompt": "Write Flutter widgets for this design",
+      "route_to": null
+    }
+  ]
+}
