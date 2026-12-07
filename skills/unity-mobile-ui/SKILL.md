@@ -4,7 +4,7 @@ description: "Makes Unity UI work well on phones and tablets: touch target sizes
 license: MIT
 compatibility: Unity 6 (6000.0+) with uGUI; UI Toolkit notes; 2022.3 compatible. Works from files alone.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   unity: "6000.0+"
 ---
 
@@ -22,6 +22,8 @@ metadata:
 - [Touch and readability](references/touch-and-text.md): target sizes, spacing, thumb reach, text size, contrast, localization.
 - [Devices and input](references/devices-and-input.md): aspect ratios, orientation, keyboard, back button, frame rate, DPI.
 - [UI performance](references/ui-performance.md): canvas splitting, raycasts, Layout Groups, masks, scroll list pooling, hiding screens, UI Toolkit notes.
+- [UI Toolkit at runtime](references/ui-toolkit-runtime.md): choosing uGUI or UI Toolkit for the version, runtime data binding, batching and masks, low-end devices.
+- Accessibility options (text scaling, subtitles, colour cues): `unity-game-accessibility`.
 
 ## Rules
 

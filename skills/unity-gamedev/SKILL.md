@@ -4,7 +4,7 @@ description: "Entry point for Unity game development: picks which Unity skill to
 license: MIT
 compatibility: Unity 6 (6000.0+). Any agent that reads Agent Skills (SKILL.md).
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Unity game development router
@@ -14,22 +14,36 @@ Load the **one or two** skills the task needs, never all of them. Each skill loa
 | Task | Skill |
 |---|---|
 | A game idea, scope, core loop, GDD, balancing, playtest plan | `game-design-doc` |
-| Folders, assemblies, scenes, save system, input, version control | `unity-project-architecture` |
+| Folders, assemblies, scenes, save system, input, version control, build profiles | `unity-project-architecture` |
 | Writing or reviewing C#: leaks, `GetComponent`, `Update`, GC, SOLID | `unity-clean-code` |
-| Building a screen from a mockup or screenshot, Canvas Scaler, anchors, 9-slice | `unity-ui-from-reference` |
+| Building a screen from a mockup or screenshot, Canvas Scaler, anchors, 9-slice, desktop UI scale | `unity-ui-from-reference` |
 | Notch, Dynamic Island, cutouts, home indicator, UI hidden under the edge | `unity-safe-area` |
-| Phone and tablet UI: touch targets, aspect ratios, keyboard, back button, scroll lists | `unity-mobile-ui` |
+| Phone and tablet UI: touch targets, aspect ratios, keyboard, back button, scroll lists, UI Toolkit runtime | `unity-mobile-ui` |
+| Text size, subtitles, colour-blind cues, flashes, remapping, hold alternatives, screen readers | `unity-game-accessibility` |
+| PC, Mac, Linux, Steam Deck display and graphics options: resolution, fullscreen, vsync, presets, upscaling | `unity-desktop-settings` |
+| Changing controls, key bindings, button prompts, gamepad-only menus | `unity-input-rebinding` |
+| Mobile start-up time, download size, heat and battery over long sessions, store launch prep | `unity-mobile-launch` |
+| Casual meta: save versions, remote tuning, onboarding, daily rewards, timers, notifications | `unity-casual-meta` |
 | Hit stop, screen shake, tweens, feedback, "it feels flat" | `unity-game-feel` |
-| Low FPS, spikes, memory, draw calls, thermal, build size | `unity-performance-profiling` |
+| Low FPS, spikes, memory, draw calls, shader stutter, desktop specs | `unity-performance-profiling` |
 | Pixel-art camera, blurry or jittering sprites | `unity-pixel-art` |
 
-## Order for a new game
+## Order for a new mobile casual game
 
-1. `game-design-doc`: one page, with the core loop and scope agreed with the user.
-2. `unity-project-architecture`: the skeleton, before content.
-3. Build features with `unity-clean-code` rules in force.
-4. UI: `unity-ui-from-reference`, then `unity-safe-area` and `unity-mobile-ui` for mobile.
-5. `unity-game-feel`, then `unity-performance-profiling` on the target device.
+1. `game-design-doc`: core loop, session length, economy.
+2. `unity-project-architecture`: Boot scene, saves, build profiles.
+3. Features with `unity-clean-code` rules in force; `unity-casual-meta` for onboarding, rewards and tuning.
+4. UI: `unity-ui-from-reference`, `unity-safe-area`, `unity-mobile-ui`, `unity-game-accessibility`.
+5. `unity-game-feel`, then `unity-performance-profiling` on a low-end phone.
+6. `unity-mobile-launch` before the soft launch.
+
+## Order for a new desktop game
+
+1. `game-design-doc`.
+2. `unity-project-architecture`: platform interfaces, build profiles per store.
+3. Features with `unity-clean-code`; input with `unity-input-rebinding` from the start.
+4. UI: `unity-ui-from-reference` (desktop UI notes), `unity-desktop-settings`, `unity-game-accessibility`.
+5. `unity-game-feel`, then `unity-performance-profiling` on the minimum spec and Steam Deck if targeted.
 
 ## Working rules for every Unity skill
 
