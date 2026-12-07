@@ -1,0 +1,15 @@
+# Unity GameDev Skills
+
+> Open Agent Skills (SKILL.md) for Unity 6 game development. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, Windsurf and other agents. Install: `npx skills add bilgehandk/Unity-GameDev-Skills`.
+
+## Skills
+- [unity-gamedev](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-gamedev/SKILL.md): router, picks the skill for a task
+- [game-design-doc](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/game-design-doc/SKILL.md): one-page GDD, core loop, scope
+- [unity-project-architecture](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-project-architecture/SKILL.md): folders, assemblies, scenes, saves, Input System, Git
+- [unity-clean-code](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-clean-code/SKILL.md): C# rules for leaks, GetComponent, Update, GC, SOLID
+- [unity-ui-from-reference](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-ui-from-reference/SKILL.md): mockup to uGUI, Canvas Scaler, anchors
+- [unity-safe-area](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-safe-area/SKILL.md): notch, Dynamic Island, cutouts
+- [unity-mobile-ui](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-mobile-ui/SKILL.md): touch targets, aspect ratios, keyboard, UI performance
+- [unity-game-feel](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-game-feel/SKILL.md): hit stop, screen shake, tweens, haptics
+- [unity-performance-profiling](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-performance-profiling/SKILL.md): budgets, Profiler, CPU/GPU bound, draw calls
+- [unity-pixel-art](https://github.com/bilgehandk/Unity-GameDev-Skills/blob/main/skills/unity-pixel-art/SKILL.md): Pixel Perfect Camera, sprite import

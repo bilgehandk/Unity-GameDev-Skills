@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#D3DAE4"/></pattern></defs>
+<rect width="1200" height="630" fill="#EEF1F5"/><rect width="1200" height="630" fill="url(#g)"/>
+<text x="80" y="230" font-family="Helvetica, Arial, sans-serif" font-size="78" font-weight="800" fill="#15213B" letter-spacing="-2">Unity GameDev Skills</text>
+<text x="80" y="300" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A5873">Agent Skills for Claude Code, Cursor, Codex,</text>
+<text x="80" y="345" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#4A5873">Gemini CLI and GitHub Copilot</text>
+<rect x="80" y="410" width="640" height="64" rx="10" fill="#F8FAFC" stroke="#D3DAE4"/>
+<text x="104" y="452" font-family="Menlo, monospace" font-size="26" fill="#15213B">npx skills add bilgehandk/Unity-GameDev-Skills</text>
+<rect x="880" y="90" width="210" height="430" rx="38" fill="#F8FAFC" stroke="#15213B" stroke-width="10"/>
+<rect x="950" y="104" width="70" height="20" rx="10" fill="#15213B"/>
+<rect x="895" y="140" width="180" height="355" rx="8" fill="none" stroke="#D62C62" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="910" y="430" width="150" height="40" rx="6" fill="#13879A"/>
+<text x="985" y="70" text-anchor="middle" font-family="Menlo, monospace" font-size="20" fill="#D62C62">1080 px</text>
+</svg>

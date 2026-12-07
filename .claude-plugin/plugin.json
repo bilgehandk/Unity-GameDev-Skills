@@ -1,0 +1,10 @@
+{
+  "name": "unity-gamedev",
+  "version": "1.0.0",
+  "description": "Unity 6 game development skills for AI coding agents.",
+  "author": { "name": "bilgehandk" },
+  "homepage": "https://github.com/bilgehandk/Unity-GameDev-Skills",
+  "repository": "https://github.com/bilgehandk/Unity-GameDev-Skills",
+  "license": "MIT",
+  "keywords": ["unity", "unity6", "gamedev", "ugui", "safe-area", "mobile", "csharp", "performance", "game-design"]
+}

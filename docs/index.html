@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unity GameDev Skills: Agent Skills for Claude Code, Cursor, Codex and Gemini CLI</title>
+<meta name="description" content="Open-source Agent Skills for Unity game development: clean C# and performance, uGUI from a mockup, safe area and notch, mobile UI, game design docs, game feel, profiling and architecture. Works with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot and Windsurf.">
+<meta name="keywords" content="Unity, Unity 6, agent skills, Claude Code skills, Cursor rules, Codex skills, Gemini CLI extension, GitHub Copilot, Unity AI, game development, uGUI, safe area, Canvas Scaler, mobile UI, Unity performance, Unity clean code, SKILL.md">
+<link rel="canonical" href="https://bilgehandk.github.io/Unity-GameDev-Skills/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Unity GameDev Skills">
+<meta property="og:description" content="Teach your AI coding agent to build Unity games like a senior engineer. One install for Claude Code, Cursor, Codex, Gemini CLI, Copilot and more.">
+<meta property="og:url" content="https://bilgehandk.github.io/Unity-GameDev-Skills/">
+<meta property="og:image" content="https://bilgehandk.github.io/Unity-GameDev-Skills/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://bilgehandk.github.io/Unity-GameDev-Skills/">
+<link rel="alternate" hreflang="tr" href="https://bilgehandk.github.io/Unity-GameDev-Skills/?lang=tr">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Unity GameDev Skills","description":"Agent Skills for Unity game development for Claude Code, Cursor, Codex, Gemini CLI and GitHub Copilot.","codeRepository":"https://github.com/bilgehandk/Unity-GameDev-Skills","programmingLanguage":["C#","Markdown"],"license":"https://opensource.org/licenses/MIT","keywords":"Unity, agent skills, Claude Code, Cursor, Codex, Gemini CLI, game development"}
+</script>
+<style>
+:root{
+  --paper:#EEF1F5; --sheet:#F8FAFC; --ink:#15213B; --ink-2:#4A5873; --rule:#D3DAE4;
+  --red:#D62C62; --cyan:#13879A; --code:#E3E8EF; --focus:#13879A;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#101A2C; --sheet:#152238; --ink:#E4EAF3; --ink-2:#A3B1C7; --rule:#26354F;
+    --red:#FF6B95; --cyan:#4CC9DA; --code:#1C2B45; --focus:#4CC9DA; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#101A2C; --sheet:#152238; --ink:#E4EAF3; --ink-2:#A3B1C7; --rule:#26354F;
+  --red:#FF6B95; --cyan:#4CC9DA; --code:#1C2B45; --focus:#4CC9DA; color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;
+  background-image:linear-gradient(var(--rule) 1px,transparent 1px),linear-gradient(90deg,var(--rule) 1px,transparent 1px);
+  background-size:48px 48px;background-attachment:fixed}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.86em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sheet{background:var(--sheet);border:1px solid var(--rule)}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;gap:20px;height:60px}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand svg{flex:none}
+nav a{text-decoration:none;color:var(--ink-2);font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink)}
+.toggles{display:flex;gap:6px}
+.tg{border:1px solid var(--rule);background:var(--sheet);color:var(--ink);font:600 13px/1 "Schibsted Grotesk",sans-serif;padding:8px 10px;border-radius:6px;cursor:pointer}
+.tg[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media (max-width:820px){nav{display:none}}
+@media (max-width:480px){.brand span{font-size:15px}.tg{padding:7px 8px}body{overflow-x:hidden}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:72px;padding-bottom:56px}
+.hero>*{min-width:0}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:0 0 20px}
+.lede{font-size:20px;color:var(--ink-2);max-width:34em;margin:0 0 28px}
+.install{border-radius:10px;overflow:hidden}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;padding:6px;border-bottom:1px solid var(--rule)}
+.tab{border:0;background:none;color:var(--ink-2);font:500 14px/1 "Schibsted Grotesk",sans-serif;padding:9px 11px;border-radius:6px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--code);color:var(--ink)}
+.cmd{display:flex;align-items:flex-start;gap:12px;padding:16px}
+.cmd pre{margin:0;flex:1;white-space:pre-wrap;word-break:break-word;line-height:1.7}
+.copy{flex:none;border:1px solid var(--rule);background:var(--paper);color:var(--ink);border-radius:6px;padding:7px 10px;font:600 13px "Schibsted Grotesk",sans-serif;cursor:pointer}
+.note{font-size:14px;color:var(--ink-2);padding:0 16px 14px;margin:0}
+
+/* phone: the one memorable element */
+.stage{position:relative;display:grid;place-items:center;min-height:560px;padding:48px 64px 0 0;overflow:hidden}
+.phone{position:relative;width:232px;height:470px;border:10px solid var(--ink);border-radius:42px;background:var(--sheet);transition:width .5s ease,height .5s ease}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:74px;height:22px;border-radius:12px;background:var(--ink);transition:all .5s ease}
+.homebar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:84px;height:4px;border-radius:2px;background:var(--ink);opacity:.8;transition:all .5s ease}
+.safe{position:absolute;inset:44px 6px 24px 6px;border:1.5px dashed var(--red);border-radius:8px;transition:inset .5s ease}
+.safe span{position:absolute;top:-10px;left:10px;background:var(--sheet);color:var(--red);font:600 11px "JetBrains Mono",monospace;padding:0 5px}
+.mini{position:absolute;inset:10px;display:flex;flex-direction:column;gap:8px}
+.mini i{display:block;border-radius:6px;background:var(--code)}
+.mini .top{height:26px;display:flex;justify-content:flex-end;padding:5px;background:none;gap:5px}
+.mini .top b{width:44px;border-radius:5px;background:var(--cyan);opacity:.85}
+.mini .art{flex:1}
+.mini .cta{height:40px;background:var(--cyan)}
+.dim{position:absolute;color:var(--red);font:600 12px "JetBrains Mono",monospace;white-space:nowrap}
+.dim.w{top:-34px;left:0;right:0;text-align:center;border-bottom:1px solid var(--red);padding-bottom:4px}
+.dim.h{top:0;bottom:0;right:-60px;display:flex;align-items:center;border-left:1px solid var(--red);padding-left:6px}
+.rotate{margin-top:26px}
+.stage.land .phone{width:470px;height:232px}
+.stage.land .island{top:50%;left:10px;transform:translateY(-50%);width:22px;height:74px}
+.stage.land .homebar{bottom:7px}
+.stage.land .safe{inset:6px 44px 22px 44px}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr);padding-top:44px}.stage{min-height:auto;padding:56px 64px 20px 0}
+  .stage.land .phone{width:min(470px,78vw);height:min(232px,39vw)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* sections */
+section{padding-top:56px;padding-bottom:56px;scroll-margin-top:60px}
+.install{scroll-margin-top:80px}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em;line-height:1.1;margin:0 0 12px}
+.sub{color:var(--ink-2);max-width:40em;margin:0 0 32px}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-radius:10px;overflow:hidden}
+.why div{padding:24px 26px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.why div:nth-child(2n){border-right:0}
+.why div:nth-last-child(-n+2){border-bottom:0}
+.why h3{margin:0 0 6px;font-size:19px}
+.why p{margin:0;color:var(--ink-2)}
+@media (max-width:700px){.why{grid-template-columns:1fr}.why div{border-right:0!important;border-bottom:1px solid var(--rule)!important}.why div:last-child{border-bottom:0!important}}
+
+/* skills list */
+.group{margin:0 0 30px}
+.group h3{font-size:15px;color:var(--cyan);margin:0 0 8px;font-weight:700}
+.skill{display:grid;grid-template-columns:260px 1fr;gap:18px;padding:16px 0;border-top:1px solid var(--rule)}
+.skill:last-child{border-bottom:1px solid var(--rule)}
+.skill a{font-family:"JetBrains Mono",monospace;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink)}
+.skill a:hover{color:var(--red)}
+.skill p{margin:0}
+.skill q{display:block;color:var(--ink-2);font-size:15px;margin-top:4px}
+@media (max-width:700px){.skill{grid-template-columns:1fr;gap:4px}}
+
+/* tokens */
+.tiers{list-style:none;margin:0;padding:0;counter-reset:t}
+.tiers li{display:grid;grid-template-columns:200px 1fr 150px;gap:18px;align-items:center;padding:14px 0;border-top:1px solid var(--rule)}
+.tiers li:last-child{border-bottom:1px solid var(--rule)}
+.tiers strong{display:block}
+.tiers small{color:var(--ink-2);font-size:14px}
+.meter{height:14px;border-radius:7px;background:var(--code);position:relative;overflow:hidden}
+.meter b{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:7px}
+.tiers .num{font-family:"JetBrains Mono",monospace;font-size:14px;text-align:right}
+@media (max-width:700px){.tiers li{grid-template-columns:1fr;gap:6px}.tiers .num{text-align:left}}
+
+/* agents table */
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+.tbl th{font-size:14px;color:var(--ink-2);font-weight:600}
+.tbl code{background:var(--code);padding:2px 6px;border-radius:4px;word-break:break-word}
+.scroll{overflow-x:auto;border-radius:10px}
+
+/* anatomy */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-radius:10px;overflow:hidden;list-style:none;margin:0;padding:0}
+.flow li{padding:20px 18px;border-right:1px solid var(--rule)}
+.flow li:last-child{border-right:0}
+.flow .k{font:600 12px "JetBrains Mono",monospace;color:var(--red)}
+.flow h3{margin:6px 0 4px;font-size:17px}
+.flow p{margin:0;color:var(--ink-2);font-size:15px}
+@media (max-width:900px){.flow{grid-template-columns:1fr}.flow li{border-right:0;border-bottom:1px solid var(--rule)}.flow li:last-child{border-bottom:0}}
+
+/* faq */
+details{border-top:1px solid var(--rule);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--red);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{color:var(--ink-2);margin:10px 0 0;max-width:46em}
+
+footer{padding:40px 0 60px;color:var(--ink-2);font-size:14px;border-top:1px solid var(--rule)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;padding:12px 18px;border-radius:8px;margin-top:22px}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--rule);margin-left:8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Unity GameDev Skills home">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="2" width="18" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6.5" y="6" width="11" height="12" rx="1.5" fill="none" stroke="var(--red)" stroke-width="1.6" stroke-dasharray="2.5 2"/></svg>
+      <span>Unity GameDev Skills</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#install" data-i18n="nav.install">Install</a>&nbsp;&nbsp;
+      <a href="#skills" data-i18n="nav.skills">Skills</a>&nbsp;&nbsp;
+      <a href="#tokens" data-i18n="nav.tokens">Tokens</a>&nbsp;&nbsp;
+      <a href="#faq">FAQ</a>&nbsp;&nbsp;
+      <a href="https://github.com/bilgehandk/Unity-GameDev-Skills">GitHub</a>
+    </nav>
+    <div class="toggles" role="group" aria-label="Language">
+      <button class="tg" data-setlang="en" aria-pressed="true">EN</button>
+      <button class="tg" data-setlang="tr" aria-pressed="false">TR</button>
+      <button class="tg" id="theme" aria-label="Toggle dark mode">◐</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1 data-i18n="hero.title">Unity know-how for your AI coding agent.</h1>
+      <p class="lede" data-i18n="hero.lede">Ten open Agent Skills that make Claude Code, Cursor, Codex, Gemini CLI and Copilot write Unity games the way a senior engineer would: leak-free C#, pixel-accurate UI that respects the notch, real profiling, and a design doc before the first line of code.</p>
+      <div class="install sheet" id="install">
+        <div class="tabs" role="tablist" aria-label="Choose your agent">
+          <button class="tab" role="tab" aria-selected="true" data-cmd="any" data-i18n="tab.any">Any agent</button>
+          <button class="tab" role="tab" aria-selected="false" data-cmd="claude">Claude Code</button>
+          <button class="tab" role="tab" aria-selected="false" data-cmd="cursor">Cursor</button>
+          <button class="tab" role="tab" aria-selected="false" data-cmd="codex">Codex</button>
+          <button class="tab" role="tab" aria-selected="false" data-cmd="gemini">Gemini CLI</button>
+          <button class="tab" role="tab" aria-selected="false" data-cmd="copilot">Copilot</button>
+        </div>
+        <div class="cmd"><pre id="cmd" role="tabpanel">npx skills add bilgehandk/Unity-GameDev-Skills</pre><button class="copy" id="copy" data-i18n="copy">Copy</button></div>
+        <p class="note" id="cmdnote" data-i18n="note.any">Detects your installed agents and links the skills into each one.</p>
+      </div>
+    </div>
+
+    <div class="stage" id="stage" aria-label="Illustration: a phone with its safe area outlined">
+      <div class="phone">
+        <span class="dim w" id="dimw">1080 px</span>
+        <span class="dim h" id="dimh">1920 px</span>
+        <div class="island"></div>
+        <div class="safe"><span>Screen.safeArea</span>
+          <div class="mini"><i class="top"><b></b><b></b></i><i class="art"></i><i class="cta"></i></div>
+        </div>
+        <div class="homebar"></div>
+      </div>
+      <button class="tg rotate" id="rotate" aria-pressed="false" data-i18n="rotate">Rotate the phone</button>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="why.title">Why agents need this</h2>
+      <p class="sub" data-i18n="why.sub">AI-written Unity code usually compiles. It also tends to subscribe to events and never unsubscribe, call GetComponent every frame, allocate garbage in Update, put buttons under the Dynamic Island and stretch a 16:9 mockup across a 21:9 phone. These skills turn those habits into checks.</p>
+      <div class="why sheet">
+        <div><h3 data-i18n="why.1t">Sourced, not guessed</h3><p data-i18n="why.1">Every rule links to the Unity 6 manual, Apple HIG or Android docs. Anything unverified is marked as such.</p></div>
+        <div><h3 data-i18n="why.2t">Light on context</h3><p data-i18n="why.2">About 900 tokens always loaded for all ten skills. Detail loads only for the step that needs it.</p></div>
+        <div><h3 data-i18n="why.3t">One source, every agent</h3><p data-i18n="why.3">Plain SKILL.md folders in the open Agent Skills format. No per-agent copies to drift apart.</p></div>
+        <div><h3 data-i18n="why.4t">Ends with a check</h3><p data-i18n="why.4">Each skill finishes with a verification step and a report format, so you get numbers and file:line findings.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2 data-i18n="skills.title">The skills</h2>
+      <p class="sub" data-i18n="skills.sub">Your agent picks the right one from what you say. You never have to name them.</p>
+
+      <div class="group"><h3 data-i18n="g.plan">Plan</h3>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-gamedev">unity-gamedev</a><p><span data-i18n="s.router">Entry point. Routes a request to the one or two skills it needs.</span><q data-i18n="s.router.q">Make me a Unity game. Where do I start?</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/game-design-doc">game-design-doc</a><p><span data-i18n="s.gdd">One-page GDD: core loop, win and lose, MoSCoW scope, pillars, economy, milestones, playtests.</span><q data-i18n="s.gdd.q">I have an idea for a roguelike, help me scope it.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-project-architecture">unity-project-architecture</a><p><span data-i18n="s.arch">Folders, assemblies, boot scene, ScriptableObject data, Input System, safe saves, Git with LFS and Smart Merge.</span><q data-i18n="s.arch.q">Set up a clean project with a save system.</q></p></div>
+      </div>
+
+      <div class="group"><h3 data-i18n="g.build">Build</h3>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-clean-code">unity-clean-code</a><p><span data-i18n="s.clean">24 rules with a scanner: event leaks, Inspector references, Update cost, GC allocations, pooling, SOLID.</span><q data-i18n="s.clean.q">Review the scripts in Assets/Scripts/Enemy.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-pixel-art">unity-pixel-art</a><p><span data-i18n="s.pixel">Pixel Perfect Camera, sprite import, grid snapping and Cinemachine for crisp retro art.</span><q data-i18n="s.pixel.q">My pixel art is blurry and jitters when the camera moves.</q></p></div>
+      </div>
+
+      <div class="group"><h3>UI</h3>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-ui-from-reference">unity-ui-from-reference</a><p><span data-i18n="s.ref">Mockup to uGUI within ±2 px: reference resolution, Canvas Scaler match, anchors from measurements, 9-slice, TMP sizes, screenshot diff.</span><q data-i18n="s.ref.q">Build this menu from menu.png (1080×1920).</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-safe-area">unity-safe-area</a><p><span data-i18n="s.safe">Notch, Dynamic Island, cutouts and home indicator for uGUI and UI Toolkit, with ready-to-use fitter scripts.</span><q data-i18n="s.safe.q">The pause button is hidden under the notch.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-mobile-ui">unity-mobile-ui</a><p><span data-i18n="s.mobile">Touch targets, thumb reach, 4:3 to 21:9, keyboard, Android back, and canvas performance.</span><q data-i18n="s.mobile.q">Buttons are hard to tap and the shop screen lags.</q></p></div>
+      </div>
+
+      <div class="group"><h3 data-i18n="g.polish">Polish and ship</h3>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-game-feel">unity-game-feel</a><p><span data-i18n="s.feel">Hit stop, Cinemachine impulse shake, squash and stretch, tweens, audio variation, haptics, coyote time, with accessibility toggles.</span><q data-i18n="s.feel.q">Combat feels flat. Add some juice.</q></p></div>
+        <div class="skill"><a href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills/unity-performance-profiling">unity-performance-profiling</a><p><span data-i18n="s.perf">Frame budgets, on-device Profiler, CPU or GPU bound, Frame Debugger, GPU Resident Drawer, textures, thermal.</span><q data-i18n="s.perf.q">It drops to 40 fps on my Pixel 6 and gets hot.</q></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tokens">
+    <div class="wrap">
+      <h2 data-i18n="tok.title">How it stays cheap</h2>
+      <p class="sub" data-i18n="tok.sub">Skills load in layers. Your agent pays for a layer only when the task reaches it.</p>
+      <ol class="tiers">
+        <li><div><strong data-i18n="tok.1">Always loaded</strong><small data-i18n="tok.1s">Name and description of each skill</small></div><div class="meter"><b style="width:18%"></b></div><div class="num">≈ 900 <span data-i18n="tok.u">tokens</span></div></li>
+        <li><div><strong data-i18n="tok.2">When a skill fires</strong><small data-i18n="tok.2s">Its SKILL.md, capped at 8 KB</small></div><div class="meter"><b style="width:38%"></b></div><div class="num">500–1,900</div></li>
+        <li><div><strong data-i18n="tok.3">When a step needs it</strong><small data-i18n="tok.3s">One reference file</small></div><div class="meter"><b style="width:26%"></b></div><div class="num">600–1,300</div></li>
+        <li><div><strong data-i18n="tok.4">Never read</strong><small data-i18n="tok.4s">Scripts are run or copied</small></div><div class="meter"><b style="width:0"></b></div><div class="num">0</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="anat.title">Every skill has the same shape</h2>
+      <p class="sub" data-i18n="anat.sub">A predictable path means predictable results, whichever model runs it.</p>
+      <ol class="flow sheet">
+        <li><span class="k">1</span><h3>Important</h3><p data-i18n="anat.1">The rules that hold for the whole task.</p></li>
+        <li><span class="k">2</span><h3>Topic map</h3><p data-i18n="anat.2">Which reference file to read for which step.</p></li>
+        <li><span class="k">3</span><h3>Procedure</h3><p data-i18n="anat.3">The steps, each with a clear done condition.</p></li>
+        <li><span class="k">4</span><h3>Final step</h3><p data-i18n="anat.4">Checks: zero Console errors, screenshots, numbers.</p></li>
+        <li><span class="k">5</span><h3>Final report</h3><p data-i18n="anat.5">A fixed format you can scan in seconds.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="agents">
+    <div class="wrap">
+      <h2 data-i18n="ag.title">Works with your agent</h2>
+      <p class="sub" data-i18n="ag.sub">The same skills folder, installed the way each tool expects.</p>
+      <div class="scroll sheet">
+        <table class="tbl">
+          <thead><tr><th data-i18n="ag.h1">Agent</th><th data-i18n="ag.h2">Install</th><th data-i18n="ag.h3">Reads skills from</th></tr></thead>
+          <tbody>
+            <tr><td>Claude Code</td><td><code>/plugin marketplace add bilgehandk/Unity-GameDev-Skills</code></td><td><code>.claude/skills</code></td></tr>
+            <tr><td>Cursor</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a cursor</code></td><td><code>.agents/skills</code>, <code>.cursor/skills</code></td></tr>
+            <tr><td>OpenAI Codex</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a codex</code></td><td><code>.agents/skills</code></td></tr>
+            <tr><td>Gemini CLI</td><td><code>gemini extensions install https://github.com/bilgehandk/Unity-GameDev-Skills</code></td><td><code>.gemini/skills</code>, <code>.agents/skills</code></td></tr>
+            <tr><td>GitHub Copilot</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a github-copilot</code></td><td><code>.github/skills</code>, <code>.agents/skills</code></td></tr>
+            <tr><td>Windsurf / Devin</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a windsurf</code></td><td><code>.windsurf/skills</code></td></tr>
+            <tr><td>Cline, Roo, Kiro, Amp, opencode</td><td><code>npx skills add bilgehandk/Unity-GameDev-Skills -a &lt;agent&gt;</code></td><td data-i18n="ag.native">Each agent's own folder</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 data-i18n="faq.title">Questions</h2>
+      <details><summary data-i18n="faq.1q">Do I need the Unity Editor open or an MCP server?</summary><p data-i18n="faq.1a">No. Every skill works by reading and editing project files. If a Unity MCP server or the Unity CLI is connected, the skills use it to read the Console, take screenshots and inspect scenes.</p></details>
+      <details><summary data-i18n="faq.2q">Which Unity versions are supported?</summary><p data-i18n="faq.2a">Unity 6 (6000.0 and later) is the target. Where an API changed, there are notes for 2022.3. Skills read ProjectSettings/ProjectVersion.txt and use the APIs of your version.</p></details>
+      <details><summary data-i18n="faq.3q">Will it rewrite my project?</summary><p data-i18n="faq.3a">Review skills report findings first and change code only when you ask. When a fix renames a serialized field, it adds FormerlySerializedAs so Inspector values survive.</p></details>
+      <details><summary data-i18n="faq.4q">How is this different from Unity's official skills?</summary><p data-i18n="faq.4a">Unity's skills drive the Editor through the Unity CLI and focus on Unity services. These work from files in any agent, and cover areas those don't: building UI from mockups, the safe area, mobile UI, design docs, game feel and clean-code review. You can install both.</p></details>
+      <details><summary data-i18n="faq.5q">Can I contribute a skill?</summary><p data-i18n="faq.5a">Yes. Read AGENTS.md in the repo: spec-only frontmatter, a short description with triggers, a body under 8 KB, a source for every rule, and the validator must pass.</p></details>
+      <a class="btn" href="https://github.com/bilgehandk/Unity-GameDev-Skills" data-i18n="cta.gh">Star it on GitHub</a><a class="btn alt" href="https://github.com/bilgehandk/Unity-GameDev-Skills/tree/main/skills" data-i18n="cta.read">Read the skills</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="foot.1">MIT licensed. Unity is a trademark of Unity Technologies. Not affiliated with Unity Technologies.</span>
+    <a href="https://github.com/bilgehandk/Unity-GameDev-Skills">github.com/bilgehandk/Unity-GameDev-Skills</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var REPO = "bilgehandk/Unity-GameDev-Skills";
+  var CMDS = {
+    any:{c:"npx skills add "+REPO, n:"note.any"},
+    claude:{c:"/plugin marketplace add "+REPO+"\n/plugin install unity-gamedev@unity-gamedev-skills", n:"note.claude"},
+    cursor:{c:"npx skills add "+REPO+" -a cursor", n:"note.cursor"},
+    codex:{c:"npx skills add "+REPO+" -a codex", n:"note.codex"},
+    gemini:{c:"gemini extensions install https://github.com/"+REPO, n:"note.gemini"},
+    copilot:{c:"npx skills add "+REPO+" -a github-copilot", n:"note.copilot"}
+  };
+  var TR = {
+    "nav.install":"Kurulum","tab.any":"Her ajan","nav.skills":"Skill'ler","nav.tokens":"Token",
+    "hero.title":"AI kod ajanın için Unity uzmanlığı.",
+    "hero.lede":"Claude Code, Cursor, Codex, Gemini CLI ve Copilot'a Unity oyunlarını kıdemli bir mühendis gibi yazdıran on açık Agent Skill: sızıntısız C#, çentiğe saygılı ve piksel doğruluğunda UI, gerçek profilleme ve ilk satır koddan önce bir tasarım dokümanı.",
+    "copy":"Kopyala","copied":"Kopyalandı",
+    "note.any":"Kurulu ajanlarını bulur ve skill'leri her birine bağlar.",
+    "note.claude":"Claude Code içinde çalıştır. İki komut, bir plugin.",
+    "note.cursor":"Skill'leri Cursor'ın okuduğu .agents/skills klasörüne kurar.",
+    "note.codex":"Skill'leri Codex'in okuduğu .agents/skills klasörüne kurar.",
+    "note.gemini":"Gemini CLI extension'ı olarak kurar.",
+    "note.copilot":"Copilot ajan modu, CLI ve VS Code için kurar.",
+    "rotate":"Telefonu döndür","rotate.back":"Dik tut",
+    "why.title":"Ajanların buna neden ihtiyacı var",
+    "why.sub":"Yapay zekânın yazdığı Unity kodu genelde derlenir. Ama event'e abone olup çıkmaz, her karede GetComponent çağırır, Update'te çöp üretir, butonları Dynamic Island'ın altına koyar ve 16:9 mockup'ı 21:9 telefonda gerer. Bu skill'ler bu alışkanlıkları kontrole çevirir.",
+    "why.1t":"Tahmin değil, kaynak","why.1":"Her kural Unity 6 kılavuzuna, Apple HIG'e ya da Android dokümanına bağlanır. Doğrulanmamış olan açıkça belirtilir.",
+    "why.2t":"Context'e hafif","why.2":"On skill için sürekli yüklenen kısım yaklaşık 900 token. Ayrıntı sadece ihtiyaç duyan adımda yüklenir.",
+    "why.3t":"Tek kaynak, her ajan","why.3":"Açık Agent Skills formatında düz SKILL.md klasörleri. Birbirinden kopacak ajan başına kopyalar yok.",
+    "why.4t":"Kontrolle biter","why.4":"Her skill bir doğrulama adımı ve rapor formatıyla biter. Sonuçta sayılar ve dosya:satır bulguları alırsın.",
+    "skills.title":"Skill'ler","skills.sub":"Ajanın ne dediğine bakıp doğru skill'i seçer. Adlarını söylemen gerekmez.",
+    "g.plan":"Planla","g.build":"Geliştir","g.polish":"Cilala ve yayınla",
+    "s.router":"Giriş noktası. İsteği ihtiyaç duyulan bir iki skill'e yönlendirir.","s.router.q":"Bana Unity'de bir oyun yap. Nereden başlayayım?",
+    "s.gdd":"Tek sayfalık GDD: core loop, kazanma ve kaybetme, MoSCoW kapsamı, sütunlar, ekonomi, kilometre taşları, oyun testleri.","s.gdd.q":"Bir roguelike fikrim var, kapsamını çıkar.",
+    "s.arch":"Klasörler, assembly'ler, boot sahnesi, ScriptableObject verisi, Input System, güvenli kayıt, LFS ve Smart Merge ile Git.","s.arch.q":"Kayıt sistemi olan temiz bir proje kur.",
+    "s.clean":"Tarayıcılı 24 kural: event sızıntıları, Inspector referansları, Update maliyeti, GC, pooling, SOLID.","s.clean.q":"Assets/Scripts/Enemy'deki script'leri incele.",
+    "s.pixel":"Keskin retro görüntü için Pixel Perfect Camera, sprite import, grid snapping ve Cinemachine.","s.pixel.q":"Pixel art'ım bulanık ve kamera hareket edince titriyor.",
+    "s.ref":"Mockup'tan ±2 px doğrulukta uGUI: referans çözünürlük, Canvas Scaler match, ölçülerden anchor, 9-slice, TMP boyutları, ekran görüntüsü karşılaştırması.","s.ref.q":"Bu menüyü menu.png'den (1080×1920) kur.",
+    "s.safe":"uGUI ve UI Toolkit için çentik, Dynamic Island, kesikler ve home çubuğu. Hazır fitter script'leriyle.","s.safe.q":"Duraklatma butonu çentiğin altında kalıyor.",
+    "s.mobile":"Dokunma alanları, başparmak erişimi, 4:3'ten 21:9'a, klavye, Android geri tuşu ve canvas performansı.","s.mobile.q":"Butonlara basmak zor ve mağaza ekranı kasıyor.",
+    "s.feel":"Hit stop, Cinemachine impulse ile sarsıntı, squash ve stretch, tween, ses varyasyonu, haptik, coyote time ve erişilebilirlik ayarları.","s.feel.q":"Dövüş yavan hissettiriyor. Biraz juice ekle.",
+    "s.perf":"Kare bütçesi, cihazda Profiler, CPU mu GPU mu darboğaz, Frame Debugger, GPU Resident Drawer, dokular, ısınma.","s.perf.q":"Pixel 6'da 40 FPS'e düşüyor ve ısınıyor.",
+    "tok.title":"Nasıl ucuz kalıyor","tok.sub":"Skill'ler katman katman yüklenir. Ajanın bir katmanın bedelini sadece görev o katmana ulaşınca öder.",
+    "tok.1":"Her zaman yüklü","tok.1s":"Her skill'in adı ve açıklaması","tok.2":"Skill tetiklenince","tok.2s":"SKILL.md dosyası, en fazla 8 KB","tok.3":"Bir adım ihtiyaç duyunca","tok.3s":"Tek bir referans dosyası","tok.4":"Hiç okunmaz","tok.4s":"Script'ler çalıştırılır ya da kopyalanır","tok.u":"token",
+    "anat.title":"Her skill aynı yapıda","anat.sub":"Tahmin edilebilir bir yol, hangi model çalıştırırsa çalıştırsın tahmin edilebilir sonuç verir.",
+    "anat.1":"Görevin tamamı için geçerli kurallar.","anat.2":"Hangi adımda hangi referans dosyasının okunacağı.","anat.3":"Her biri net bir bitiş koşuluna sahip adımlar.","anat.4":"Kontroller: sıfır Console hatası, ekran görüntüsü, sayılar.","anat.5":"Saniyeler içinde okunabilen sabit bir format.",
+    "ag.title":"Ajanınla çalışır","ag.sub":"Aynı skills klasörü, her aracın beklediği şekilde kurulur.","ag.h1":"Ajan","ag.h2":"Kurulum","ag.h3":"Skill'leri okuduğu yer","ag.native":"Her ajanın kendi klasörü",
+    "faq.title":"Sorular",
+    "faq.1q":"Unity Editor'ün açık olması ya da bir MCP sunucusu gerekir mi?","faq.1a":"Hayır. Her skill proje dosyalarını okuyup düzenleyerek çalışır. Unity MCP sunucusu ya da Unity CLI bağlıysa Console'u okumak, ekran görüntüsü almak ve sahneleri incelemek için onları kullanır.",
+    "faq.2q":"Hangi Unity sürümleri destekleniyor?","faq.2a":"Hedef Unity 6 (6000.0 ve sonrası). API'nin değiştiği yerlerde 2022.3 için notlar var. Skill'ler ProjectSettings/ProjectVersion.txt dosyasını okuyup senin sürümünün API'lerini kullanır.",
+    "faq.3q":"Projemi baştan mı yazar?","faq.3a":"İnceleme yapan skill'ler önce bulguları raporlar, kodu sadece sen istersen değiştirir. Bir düzeltme serialize edilmiş bir alanın adını değiştirirse, Inspector değerleri kaybolmasın diye FormerlySerializedAs ekler.",
+    "faq.4q":"Unity'nin resmi skill'lerinden farkı ne?","faq.4a":"Unity'nin skill'leri Editor'ü Unity CLI üzerinden yönetir ve Unity servislerine odaklanır. Bunlar her ajanda dosyalarla çalışır ve onların kapsamadığı alanları ele alır: mockup'tan UI, safe area, mobil UI, tasarım dokümanı, oyun hissi ve temiz kod incelemesi. İkisini birlikte kurabilirsin.",
+    "faq.5q":"Skill ekleyebilir miyim?","faq.5a":"Evet. Repodaki AGENTS.md dosyasını oku: sadece spec frontmatter'ı, tetikleyici kelimeler içeren kısa bir açıklama, 8 KB altında bir gövde, her kural için bir kaynak. Doğrulama script'i de geçmeli.",
+    "cta.gh":"GitHub'da yıldızla","cta.read":"Skill'leri oku",
+    "foot.1":"MIT lisanslı. Unity, Unity Technologies'in ticari markasıdır. Unity Technologies ile bağlantılı değildir."
+  };
+  var EN = {};
+  document.querySelectorAll("[data-i18n]").forEach(function(el){ EN[el.dataset.i18n] = el.textContent; });
+  EN["copied"] = "Copied"; EN["rotate.back"] = "Hold it upright";
+  EN["note.claude"] = "Run inside Claude Code. Two commands, one plugin.";
+  EN["note.cursor"] = "Installs into .agents/skills, which Cursor reads.";
+  EN["note.codex"] = "Installs into .agents/skills, which Codex reads.";
+  EN["note.gemini"] = "Installs as a Gemini CLI extension.";
+  EN["note.copilot"] = "Installs for Copilot agent mode, CLI and VS Code.";
+  var lang = "en";
+  var stage = document.getElementById("stage"), rot = document.getElementById("rotate");
+  function t(k){ return (lang === "tr" ? TR[k] : EN[k]) || EN[k] || ""; }
+  function store(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+  function read(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+
+  function setLang(l){
+    lang = l === "tr" ? "tr" : "en";
+    document.documentElement.lang = lang; document.documentElement.dataset.lang = lang;
+    document.querySelectorAll("[data-i18n]").forEach(function(el){ var v = t(el.dataset.i18n); if (v) el.textContent = v; });
+    document.querySelectorAll("[data-setlang]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.dataset.setlang === lang)); });
+    rotateLabel(); store("lang", lang);
+  }
+  var q = new URLSearchParams(location.search).get("lang");
+  setLang(q || read("lang") || "en");
+  document.querySelectorAll("[data-setlang]").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.dataset.setlang); }); });
+
+  var cmd = document.getElementById("cmd"), note = document.getElementById("cmdnote");
+  document.querySelectorAll(".tab").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      document.querySelectorAll(".tab").forEach(function(x){ x.setAttribute("aria-selected", "false"); });
+      tab.setAttribute("aria-selected", "true");
+      var c = CMDS[tab.dataset.cmd]; cmd.textContent = c.c; note.dataset.i18n = c.n; note.textContent = t(c.n);
+    });
+  });
+  var copyBtn = document.getElementById("copy");
+  copyBtn.addEventListener("click", function(){
+    var done = function(){ copyBtn.textContent = t("copied"); setTimeout(function(){ copyBtn.textContent = t("copy"); }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(cmd.textContent).then(done, done); else done();
+  });
+
+  function rotateLabel(){ rot.textContent = t(stage.classList.contains("land") ? "rotate.back" : "rotate"); }
+  rot.addEventListener("click", function(){
+    var land = stage.classList.toggle("land");
+    rot.setAttribute("aria-pressed", String(land));
+    document.getElementById("dimw").textContent = land ? "1920 px" : "1080 px";
+    document.getElementById("dimh").textContent = land ? "1080 px" : "1920 px";
+    rotateLabel();
+  });
+
+  var root = document.documentElement, saved = read("theme");
+  if (saved) root.dataset.theme = saved;
+  document.getElementById("theme").addEventListener("click", function(){
+    var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark"; store("theme", root.dataset.theme);
+  });
+})();
+</script>
+</body>
+</html>
